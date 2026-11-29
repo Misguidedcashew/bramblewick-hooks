@@ -1,0 +1,39 @@
+{
+  "name": "Cartload of Kettlebrook Clay",
+  "img": "icons/commodities/stone/paver-brick-brown.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "kettlebrookClay",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 200,
+    "description": {
+      "public": "<p>Good red clay from Kettlebrook, for daub, chimneys and patching walls. Heavy, wet, and gets everywhere.</p><p><em>Quest item: Rain on the Thatch.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834274,
+    "modifiedTime": 1794770834274,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "c97Zlh22imRVHoin",
+  "_key": "!items!c97Zlh22imRVHoin"
+}

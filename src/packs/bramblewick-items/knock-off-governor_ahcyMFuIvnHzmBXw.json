@@ -1,0 +1,39 @@
+{
+  "name": "Knock-off Governor",
+  "img": "icons/commodities/tech/cog-brass.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "knockoffGovernor",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>A cheap copy of Pipkin’s brass governor, sold to Nuffin by Fizzwick Spoke. Inside, a second set of copper contacts lets a control lever override it. Proof the commissioned Ploughjacks are rigged.</p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794944751044,
+    "modifiedTime": 1794944751044,
+    "lastModifiedBy": "7Harom90Go2Qfylw"
+  },
+  "_id": "ahcyMFuIvnHzmBXw",
+  "folder": null,
+  "_key": "!items!ahcyMFuIvnHzmBXw"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Surveyor's Plan of Bramble Bridge",
+  "img": "icons/sundries/documents/blueprint-recipe-alchemical.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "bridgePlan",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 0,
+    "description": {
+      "public": "<p>An old surveyor’s plan of the original bridge at Bramble Brook, found in Mabberly’s study: pilings, spans and a note in the margin, <em>needs proper stone, not whatever Larkspire sends</em>. With it, the village can build its own bridge.</p><p><em>Quest item: The Bridge at Bramble Brook.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834348,
+    "modifiedTime": 1794770834348,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "MkXldkDaHlsK62Pr",
+  "_key": "!items!MkXldkDaHlsK62Pr"
+}

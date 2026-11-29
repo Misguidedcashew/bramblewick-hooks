@@ -1,0 +1,39 @@
+{
+  "name": "Old Mother Dewberry’s Plans",
+  "img": "icons/sundries/documents/blueprint-recipe-alchemical.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "motherDewberryPlans",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>Sixty-year-old plans for Dewdrop’s <em>first</em> waterwheel, in faded ink, signed <strong>M. Dewberry</strong>. In the margin, a sketch of a little whistling governor, labelled <em>one day</em>. </p><p><em>Quest item: Prior Art. Evidence for the Grand Trial.</em></p><p></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794859927524,
+    "modifiedTime": 1794859927524,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "Sqe9Uu7lFNuQMDoa",
+  "_key": "!items!Sqe9Uu7lFNuQMDoa"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Nuffin's Patent Filing",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "nuffinsFiling",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>Nuffin Mosswheel’s patent filing for the waterwheel governor. The signature is Nuffin’s. The diagrams are not in his hand, and are initialled <strong>P.D.</strong> in one corner. There are teacake crumbs in the fold. </p><p><em>Quest item: Spanners in the Works. Evidence for the Grand Trial.</em></p><p></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794859927584,
+    "modifiedTime": 1794859927584,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "Rbb8Ee52IossX9iO",
+  "_key": "!items!Rbb8Ee52IossX9iO"
+}

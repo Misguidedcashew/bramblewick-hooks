@@ -1,0 +1,42 @@
+{
+  "name": "Mabberly's Reeve's Seal",
+  "type": "accessory",
+  "img": "icons/equipment/finger/ring-band-copper.webp",
+  "system": {
+    "identifier": "mabberlysSeal",
+    "category": "jewelry",
+    "quantity": 1,
+    "weight": 0,
+    "price": 500,
+    "quality": "fine",
+    "broken": false,
+    "enchantment": "mundane",
+    "equipped": false,
+    "invested": false,
+    "properties": [],
+    "description": {
+      "public": "<p>The old Reeve of Bramblewick's signet ring, given by his ghost. It still carries legal weight in the village, and documents sealed with it are honoured by the parish. <strong>While equipped, you gain a Boon on Diplomacy checks while targeting a Bramblewick villager.</strong></p><p><em>Bramblewick’s Finest homebrew, adapted from Ring.</em></p>",
+      "private": ""
+    },
+    "actions": []
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794769065934,
+    "modifiedTime": 1794769065934,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "GAZF0fYPXf4mIt8s",
+  "_key": "!items!GAZF0fYPXf4mIt8s"
+}

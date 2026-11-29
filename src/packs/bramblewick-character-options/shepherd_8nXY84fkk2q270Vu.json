@@ -1,0 +1,60 @@
+{
+  "name": "Shepherd",
+  "type": "background",
+  "img": "icons/weapons/staves/staff-simple-hooked.webp",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": "<p>Somebody left you as a baby, and you have never found out who. Dobbs, the village smith, and his wife Greta took you in. Greta died some years ago. Dobbs kept you, and as far as anyone can tell it never occurred to him not to. You grew up in a dwarf household in a smithy full of dwarf-sized furniture, and by the age of twelve you were banging your head on the doorframe twice a day. You never grew a beard, and you have stopped being asked about it.</p><p>Dobbs tried to teach you the trade, patiently and for years. Every horseshoe you made came out a slightly different shape, and you were usually looking out of the window while you made it. In the end Dobbs, who is not good at saying things, had a quiet word with Hob Tanner the drover, and one morning there was a crook leaning by the door. You have been out on the hills with Hob’s flock ever since. You know every sheep by name, you know which ones will go into the Thornwood given half a chance (Margaret), and you know the woods around Bramblewick better than most people know their own kitchens.</p><p>You are not a dwarf, and you are not a smith. But you came out of that smithy with strong arms, a lot of patience, and a father who still checks the weather for you every morning and pretends he isn’t.</p><h3>What you gained</h3><ul><li><strong>Training:</strong> Wilderness (every season out on the hills), Athletics (hauling ewes out of ditches and walking the high pastures every day), Stealth (getting close to a nervous flock without starting a stampede), Intimidation (seeing off foxes, wolves and the occasional cheeky goblin), Heavy Weapons (years of swinging Dobbs’ hammers, even if nothing useful came of it), and Light Weapons (a shepherd’s knife, which you use for everything).</li><li><strong>Knowledge:</strong> Beasts and Tracking. You can tell what went through a field last night, and whether it will be back.</li><li><strong>Talents:</strong> Diversionist (nothing pulls a wolf away from the flock like a lot of noise in the wrong direction), Preparedness (twine, a spare knife and something to eat, always), and Rune: Life (you have brought round more half-dead lambs in the lambing shed than anyone can count).</li></ul><h3>Hooks</h3><ul><li>Who was your birth mother, and why did she leave you? (Deliberately unanswered.) Does anyone in Bramblewick know more than they have said?</li><li>Dobbs never asks you for anything. When he finally does, it will matter.</li><li>Hob’s flock has to get to the Fair, and Margaret has other ideas.</li><li>You have spent your life out on the hills around Bramblewick. When something strange starts happening there, you will notice it before anyone else does.</li></ul>",
+    "training": [
+      "athletics",
+      "stealth",
+      "wilderness",
+      "intimidation",
+      "heavy",
+      "light"
+    ],
+    "talents": [
+      {
+        "item": "Compendium.crucible.talent.Item.diversionist0000",
+        "level": 0
+      },
+      {
+        "item": "Compendium.crucible.talent.Item.preparedness0000",
+        "level": 0
+      },
+      {
+        "item": "Compendium.crucible.talent.Item.runeLife00000000",
+        "level": 0
+      }
+    ],
+    "identifier": "Shepherd",
+    "ui": {
+      "color": "#8a3b6e"
+    },
+    "knowledge": [
+      "beasts",
+      "tracking"
+    ],
+    "languages": [
+      "common"
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1795985758372,
+    "modifiedTime": 1795985860815,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": "Item.mdr0wJ0o57VPhM7h",
+    "exportSource": null
+  },
+  "_id": "8nXY84fkk2q270Vu",
+  "_key": "!items!8nXY84fkk2q270Vu"
+}

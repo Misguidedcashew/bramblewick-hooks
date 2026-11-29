@@ -1,0 +1,39 @@
+{
+  "name": "Silver Standard Figurine",
+  "img": "icons/sundries/books/book-embossed-steel-brown.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "silverStandardFigurine",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 50,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>A painted wooden souvenir figurine of Brogan Ironmantle of the Silver Standard, sold in Larkspire at the height of their fame. Much loved by a goblin. Missing an arm. A collector in Larkspire would pay a few silver; a goblin would pay considerably more.</p><p><em>Bramblewick’s Finest homebrew, adapted from Book.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794769065651,
+    "modifiedTime": 1794769065651,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "qfWVBJKfCWCIomei",
+  "_key": "!items!qfWVBJKfCWCIomei"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Great Ploughjack Crank",
+  "img": "icons/commodities/metal/ingot-iron.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "ploughjackCrank",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 5,
+    "description": {
+      "public": "<p>The heavy brass activation crank of the Great Ploughjack. Whoever holds it can wake the machine. </p><p><em>Quest item: The Great Ploughjack. Nuffin takes it from the workshop.</em></p><p></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794859927714,
+    "modifiedTime": 1794859927714,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "mF5mUN4IWWuDKJq2",
+  "_key": "!items!mF5mUN4IWWuDKJq2"
+}

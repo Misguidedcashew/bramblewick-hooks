@@ -1,0 +1,39 @@
+{
+  "name": "Crate of Night-Time Tonic",
+  "img": "icons/containers/boxes/crate-reinforced-brown.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "nightTimeTonic",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 15,
+    "description": {
+      "public": "<p>A very large crate of Granny Thatch’s “night-time tonic”, addressed to Crannach Lodge. Granny thinks it is for the Crannachs’ insomnia. It is a strong sleeping draught, and there is far too much of it for two people.</p><p><em>A clue for Ronan’s thread.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834607,
+    "modifiedTime": 1794770834607,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "J1ZCSxD6LBJBDJ6H",
+  "_key": "!items!J1ZCSxD6LBJBDJ6H"
+}

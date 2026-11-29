@@ -1,0 +1,39 @@
+{
+  "name": "Writ of Heresy",
+  "img": "icons/sundries/scrolls/scroll-bound-sealed-red.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "writOfHeresy",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>A writ from Wrenni Teasprocket of the Patient Cog, summoning Pipkin Dewberry “to answer for invention without licence or blessing”. Beautifully lettered, with a small cog drawn at the bottom. </p><p><em>Quest item: Heresy of the Patient Cog.</em></p><p></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794859927854,
+    "modifiedTime": 1794859927855,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "nug004RygQCmbXUD",
+  "_key": "!items!nug004RygQCmbXUD"
+}

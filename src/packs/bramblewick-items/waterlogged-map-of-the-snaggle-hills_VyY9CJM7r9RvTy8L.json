@@ -1,0 +1,39 @@
+{
+  "name": "Waterlogged Map of the Snaggle Hills",
+  "img": "icons/sundries/books/book-embossed-steel-brown.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "snaggleHillsMap",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 10,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>A soggy, half-legible map of the Snaggle Hills from a drowned satchel. It marks two more caves and a spot labelled, simply, NO.</p><p><em>Bramblewick’s Finest homebrew, adapted from Book.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794769065829,
+    "modifiedTime": 1794769065830,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "VyY9CJM7r9RvTy8L",
+  "_key": "!items!VyY9CJM7r9RvTy8L"
+}

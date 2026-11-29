@@ -1,0 +1,42 @@
+{
+  "name": "Spring-Heeled Boots",
+  "type": "accessory",
+  "img": "icons/equipment/feet/boots-leather-laced-brown.webp",
+  "system": {
+    "identifier": "springHeeledBoots",
+    "category": "clothing",
+    "quantity": 1,
+    "weight": 0,
+    "price": 2500,
+    "quality": "fine",
+    "broken": false,
+    "enchantment": "minor",
+    "equipped": false,
+    "invested": false,
+    "properties": [],
+    "description": {
+      "public": "<p>Gnomish boots with coiled brass springs in the heels. <strong>While equipped, you gain a Boon on Athletics checks.</strong> They squeak.</p>",
+      "private": ""
+    },
+    "actions": []
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794859927264,
+    "modifiedTime": 1794859927265,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "rMmEPHdb5hElcVmC",
+  "_key": "!items!rMmEPHdb5hElcVmC"
+}

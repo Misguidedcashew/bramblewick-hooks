@@ -1,0 +1,39 @@
+{
+  "name": "Quill's Commission Letter",
+  "img": "icons/sundries/documents/document-sealed-red-tan.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "quillsCommission",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>A letter from the Office of the Assessor of Small Holdings, Larkspire:</p><blockquote style=\"border-left:3px solid #6E2A47;padding:.3em .8em;background:rgba(110,42,71,.08);font-style:italic\">The Crown will purchase twelve (12) Ploughjack labour-engines from the holder of the licence, to replace unreliable rural labour in the Alderwyn holdings. Payment on delivery. Delays will be noted.</blockquote><p><em>Quest item: The Grand Trial of Inventions. Read aloud by Warden Dunn.</em></p><p></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794859927894,
+    "modifiedTime": 1794859927895,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "ii9rsVh1fZWb8hhH",
+  "_key": "!items!ii9rsVh1fZWb8hhH"
+}

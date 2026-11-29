@@ -1,0 +1,60 @@
+{
+  "name": "Wayward Noble",
+  "type": "background",
+  "img": "icons/equipment/head/crown-feather-brown.webp",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": "<p>You were raised in a great house, and raised <em>strictly</em>: deportment at dawn, etiquette at noon, dancing and fencing in the afternoon, and a governess who could hear a creaking floorboard three rooms away. You learned everything they taught you. You also learned to climb out of a third-floor window in a ballgown, talk your way past the night guard, and be back in bed before the household woke.</p><p>Then came the Incident. Nobody in your family speaks of it, and nobody outside it is allowed to. Rather than a public disgrace, the Crown found a quieter solution: your family was “promoted” to the Reeveship of Bramblewick, a village so far from Larkspire that the Duke has to be reminded it exists. Your parents insist on keeping up appearances. You find the whole thing faintly ridiculous.</p><p>You are not a thief. You have never needed to be. What you are is restless, curious and allergic to being told no, and very good at going where you are not supposed to be. Bramblewick has far fewer locked doors than Larkspire, and far more interesting woods.</p><h3>What you gained</h3><ul><li><strong>Training:</strong> Society and Diplomacy (a proper upbringing), Stealth and Deception (an improper one), Light Weapons (fencing lessons, taken seriously), and Athletics (rooftops, trellises and garden walls).</li><li><strong>Knowledge:</strong> Politics and Intrigue. You grew up listening at doors.</li><li><strong>Talents:</strong> Lunge (the fencing master was very good), Sneak (the governess was better, but not always), and Diversionist (nothing gets a guard to look the other way like a well-timed scene).</li></ul><h3>Hooks</h3><ul><li>What was the Incident? (Deliberately unanswered.) Who in Larkspire still remembers it?</li><li>Your family are the Reeve’s household: every job on the notice board is, technically, one of your parents’ problems.</li><li>Someone from your old life turns up in Bramblewick, and they know exactly why you’re here.</li><li>Your title still opens doors in Larkspire. It also gets them slammed.</li></ul>",
+    "training": [
+      "society",
+      "diplomacy",
+      "stealth",
+      "deception",
+      "light",
+      "athletics"
+    ],
+    "talents": [
+      {
+        "item": "Compendium.crucible.talent.Item.lunge00000000000",
+        "level": 0
+      },
+      {
+        "item": "Compendium.crucible.talent.Item.sneak00000000000",
+        "level": 0
+      },
+      {
+        "item": "Compendium.crucible.talent.Item.diversionist0000",
+        "level": 0
+      }
+    ],
+    "identifier": "waywardNoble",
+    "ui": {
+      "color": "#8a3b6e"
+    },
+    "knowledge": [
+      "politics",
+      "intrigue"
+    ],
+    "languages": [
+      "common"
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_id": "mdr0wJ0o57VPhM7h",
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794576442153,
+    "modifiedTime": 1794582807424,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!mdr0wJ0o57VPhM7h"
+}

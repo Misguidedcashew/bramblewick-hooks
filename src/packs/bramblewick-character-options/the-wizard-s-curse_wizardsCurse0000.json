@@ -1,0 +1,36 @@
+{
+  "name": "The Wizard's Curse",
+  "type": "talent",
+  "img": "icons/creatures/birds/corvid-flying-wings-purple.webp",
+  "system": {
+    "nodes": [],
+    "description": "<p><em>Once, Krip was an elf with a quick tongue and no sense of when to stop using it. Then he said the wrong thing to the wrong wizard. Now he is something the world has no name for: feathered, beaked, hunched, with talon-fingers and black eyes, and a voice that is no longer his own.</em></p>\n<p><strong>Stolen Voice.</strong> You cannot speak in your own words. You can only reproduce sounds, voices and phrases you have heard, exactly as you heard them. You can still understand every language you know, and you can write.</p>\n<p><strong>Perfect Mimicry.</strong> Any voice or sound you have heard, you can reproduce flawlessly. When you use a mimicked voice or sound to deceive, you gain a @Rule[dice.boon]{Boon} on the Deception check.</p>\n<p><strong>Bird's Eye.</strong> You gain a @Rule[dice.boon]{Boon} on Awareness checks to notice movement, glints of metal and small, out-of-place details.</p>\n<p><strong>Nameless Shape.</strong> No creature like you exists in Alderwyn. Strangers react with fear, fascination or suspicion, at the Gamemaster's discretion.</p>\n<p><em>GM note: a bespoke talent granted by the GM; it does not cost talent points. Remove it if the curse is ever lifted.</em></p>",
+    "actions": [],
+    "training": "",
+    "keywords": [],
+    "spellcraft": "",
+    "iconicSpells": 0,
+    "requirements": {
+      "training": {}
+    }
+  },
+  "folder": null,
+  "_id": "wizardsCurse0000",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794762677925,
+    "modifiedTime": 1794762677925,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!wizardsCurse0000"
+}

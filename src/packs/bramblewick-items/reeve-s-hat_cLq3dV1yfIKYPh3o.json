@@ -1,0 +1,39 @@
+{
+  "name": "Reeve's Hat",
+  "img": "icons/equipment/head/hat-belted-simple.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "reevesHat",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>A tall, slightly crushed hat belonging to the Reeve of Bramblewick, worn at Nettlebrow’s court as a trophy. The Reeve will be very glad to have it back, and very keen that nobody mentions how it went missing.</p><p><em>Quest item: The Goblin Problem.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834048,
+    "modifiedTime": 1794770834048,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "cLq3dV1yfIKYPh3o",
+  "_key": "!items!cLq3dV1yfIKYPh3o"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Letter from Larkspire",
+  "img": "icons/sundries/documents/envelope-sealed-red-tan.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "letterFromLarkspire",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 0,
+    "description": {
+      "public": "<p>A letter for Kleeia from relatives who stayed in Larkspire, delivered by Ambrose Vell with a parcel of very proper dresses. It hints that the Incident is still talked about at court, and that Assessor Quill has been asking questions about the family.</p><p><em>Random encounter 25.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834634,
+    "modifiedTime": 1794770834634,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "853PFZDkdacUlYsy",
+  "_key": "!items!853PFZDkdacUlYsy"
+}

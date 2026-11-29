@@ -1,0 +1,39 @@
+{
+  "name": "Old Tusk's Tusk",
+  "img": "icons/sundries/books/book-embossed-steel-brown.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "oldTusksTusk",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 300,
+    "quantity": 1,
+    "weight": 4,
+    "description": {
+      "public": "<p>A great yellowed boar tusk taken from Old Tusk at Hartwhistle Chase, a frayed blue Crannach ribbon still knotted round it. A trophy of the first real hunt.</p><p><em>Bramblewick’s Finest homebrew, adapted from Book.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794769066014,
+    "modifiedTime": 1794769066014,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "ZGVfQ86euiR6P2Ez",
+  "_key": "!items!ZGVfQ86euiR6P2Ez"
+}

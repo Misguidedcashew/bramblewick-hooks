@@ -1,0 +1,108 @@
+{
+  "name": "Pocket Glowlamp",
+  "type": "tool",
+  "img": "icons/sundries/lights/lantern-iron-lit-yellow.webp",
+  "system": {
+    "identifier": "pocketGlowlamp",
+    "category": "implement",
+    "quantity": 1,
+    "weight": 2,
+    "price": 600,
+    "quality": "fine",
+    "broken": false,
+    "enchantment": "mundane",
+    "equipped": false,
+    "invested": false,
+    "properties": [
+      "stackable"
+    ],
+    "description": {
+      "public": "<p>A palm-sized Glass Lantern League lamp that glows steadily without oil. Licensed, naturally.</p>",
+      "private": ""
+    },
+    "actions": [
+      {
+        "id": "lightLantern",
+        "name": "Light Lantern",
+        "img": "icons/sundries/lights/lantern-iron-yellow.webp",
+        "description": "<p>You ignite the @ref[item.name], producing steady illumination in a wide radius. This action consumes one unit of @UUID[Compendium.crucible.equipment.Item.lanternOil000000]{Lantern Oil} from your inventory; the burn duration depends on the quality of the oil consumed:</p><ul><li><p><strong>Shoddy</strong> - 1 hour</p></li><li><p><strong>Standard</strong> - 4 hours</p></li><li><p><strong>Fine</strong> - 12 hours</p></li><li><p><strong>Superior</strong> - 24 hours</p></li><li><p><strong>Masterwork</strong> - 48 hours</p></li></ul>",
+        "condition": "",
+        "cost": {
+          "action": 1,
+          "focus": 0,
+          "heroism": 0,
+          "hands": 1,
+          "weapon": false
+        },
+        "range": {
+          "minimum": null,
+          "maximum": null,
+          "weapon": false
+        },
+        "target": {
+          "type": "self",
+          "number": 1,
+          "scope": 1,
+          "self": false
+        },
+        "effects": [
+          {
+            "name": "Lantern",
+            "scope": 1,
+            "result": {
+              "type": "any",
+              "all": false
+            },
+            "statuses": [],
+            "duration": {
+              "value": 4,
+              "units": "hours",
+              "expiry": null,
+              "expired": false
+            },
+            "system": {
+              "changes": [],
+              "dot": [],
+              "maintenance": {
+                "cost": null,
+                "hands": 0
+              },
+              "regions": [],
+              "summons": [],
+              "properties": [],
+              "lights": [],
+              "suppression": {}
+            }
+          }
+        ],
+        "tags": [],
+        "summon": null,
+        "persistRegion": false,
+        "regionBehavior": null
+      }
+    ],
+    "skills": [
+      "awareness",
+      "stealth"
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794859927365,
+    "modifiedTime": 1794859927366,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "LWGuzldHR9SQTVSS",
+  "_key": "!items!LWGuzldHR9SQTVSS"
+}

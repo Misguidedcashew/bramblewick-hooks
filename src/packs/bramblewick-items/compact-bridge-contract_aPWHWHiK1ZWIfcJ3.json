@@ -1,0 +1,39 @@
+{
+  "name": "Compact Bridge Contract",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "bridgeContract",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 0,
+    "description": {
+      "public": "<p>Wren Osgood’s contract: the Ferrow River Compact will build a fine new bridge at Bramble Brook, in exchange for collecting a copper toll on every crossing. Clause 14 says the arrangement lasts <em>in perpetuity</em>. That is not a figure of speech.</p><p><em>Quest item: The Bridge at Bramble Brook.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834381,
+    "modifiedTime": 1794770834381,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "aPWHWHiK1ZWIfcJ3",
+  "_key": "!items!aPWHWHiK1ZWIfcJ3"
+}

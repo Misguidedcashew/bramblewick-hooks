@@ -1,0 +1,105 @@
+{
+  "name": "Goblin",
+  "type": "taxonomy",
+  "img": "icons/creatures/unholy/demon-fire-horned-mask.webp",
+  "system": {
+    "description": "<p>Goblins are small, quick and opportunistic humanoids. They live in bands that are less a society than a running argument. Individually they are cowardly and easily distracted. In numbers, and near pie, they are a genuine nuisance.</p><p><em>Homebrew taxonomy for Bramblewick's Finest, adapted from Hobgoblin.</em></p>",
+    "category": "humanoid",
+    "abilities": {
+      "wisdom": 2,
+      "presence": 2,
+      "intellect": 2,
+      "strength": 1,
+      "toughness": 2,
+      "dexterity": 3
+    },
+    "resistances": {
+      "bludgeoning": {
+        "value": 0,
+        "immune": false
+      },
+      "corruption": {
+        "value": 0,
+        "immune": false
+      },
+      "piercing": {
+        "value": 0,
+        "immune": false
+      },
+      "slashing": {
+        "value": 0,
+        "immune": false
+      },
+      "poison": {
+        "value": 1,
+        "immune": false
+      },
+      "acid": {
+        "value": 0,
+        "immune": false
+      },
+      "fire": {
+        "value": 0,
+        "immune": false
+      },
+      "cold": {
+        "value": 0,
+        "immune": false
+      },
+      "electricity": {
+        "value": 0,
+        "immune": false
+      },
+      "psychic": {
+        "value": 0,
+        "immune": false
+      },
+      "radiant": {
+        "value": -1,
+        "immune": false
+      },
+      "void": {
+        "value": 0,
+        "immune": false
+      }
+    },
+    "characteristics": {
+      "equipment": true,
+      "spells": true,
+      "blooded": true,
+      "temperature": ""
+    },
+    "movement": {
+      "size": 3,
+      "heightRatio": 1.5,
+      "stride": 10
+    },
+    "talents": [
+      {
+        "item": "Compendium.crucible.adversary-talents.Item.darkvision000000",
+        "level": null
+      }
+    ],
+    "identifier": "goblin",
+    "equipment": []
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_id": "8bBl2Wd52TBGnUul",
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794576442183,
+    "modifiedTime": 1794576442183,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!8bBl2Wd52TBGnUul"
+}
