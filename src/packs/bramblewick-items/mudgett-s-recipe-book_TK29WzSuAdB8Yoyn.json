@@ -1,0 +1,39 @@
+{
+  "name": "Mudgett's Recipe Book",
+  "img": "icons/sundries/books/book-embossed-steel-brown.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "mudgettsRecipeBook",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 40,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>Cook Mudgett's recipe book: mostly drawings of pies, some of them anatomically ambitious. <strong>While carried, you gain a Boon on Cooking checks.</strong></p><p><em>Bramblewick’s Finest homebrew, adapted from Book.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794769065714,
+    "modifiedTime": 1794769065714,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "TK29WzSuAdB8Yoyn",
+  "_key": "!items!TK29WzSuAdB8Yoyn"
+}

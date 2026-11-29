@@ -1,0 +1,7 @@
+{
+  "name": "bramblewick-hooks",
+  "private": true,
+  "type": "module",
+  "scripts": { "build:packs": "node tools/build-packs.mjs ." },
+  "devDependencies": { "@foundryvtt/foundryvtt-cli": "1.1.0" }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Chest of Mismatched Cutlery",
+  "img": "icons/containers/chest/chest-reinforced-steel-brown.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "mismatchedCutlery",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 120,
+    "quantity": 1,
+    "weight": 8,
+    "description": {
+      "public": "<p>A small chest of spoons, forks and knives from at least eleven different households in Bramblewick. Returning them earns gratitude; selling them earns a reputation.</p><p><em>Bramblewick’s Finest homebrew, adapted from Book.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794769065754,
+    "modifiedTime": 1794769065754,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "ertcRqBi0bYmuTen",
+  "_key": "!items!ertcRqBi0bYmuTen"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Hartwhistle Hunt Invitation",
+  "img": "icons/sundries/documents/document-official-capital.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "huntInvitation",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 0,
+    "description": {
+      "public": "<p>A gold-edged card in Crannach green:</p><blockquote style=\"border-left:3px solid #6E2A47;padding:.3em .8em;font-style:italic\">Master and Mistress Crannach request the pleasure of Master Ronan’s companions at the Hartwhistle Hunt. Refreshments will be served. <s>Danger is not anticipated.</s> <em>there will be LOADS of danger</em></blockquote><p><em>Quest item: The Hunt at Hartwhistle.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834584,
+    "modifiedTime": 1794770834584,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "yTc6Flzgu8snfydM",
+  "_key": "!items!yTc6Flzgu8snfydM"
+}

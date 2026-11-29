@@ -1,0 +1,60 @@
+{
+  "name": "Exiled Firebrand",
+  "type": "background",
+  "img": "icons/sundries/books/book-symbol-fire-gold-orange.webp",
+  "folder": null,
+  "system": {
+    "description": "<p>You are the son of Provost Glimmerwick Tallowby of the Glass Lantern League, and you grew up in Dewdrop Burrow surrounded by books, lanterns and very important gnomes. You were meant to follow your father into the League. Instead you followed the evidence.</p><p>The evidence was this. Burrow-Warden Womble Cricketcap went down to his cellar empty-handed and came back up carrying shanks of what could only be gnome meat. You had also read a treatise on foreign economics, which made it very clear that goblins are quietly replacing ordinary citizens everywhere. You “borrowed” some of your father’s spellbooks and set fire to the Warden’s cellar to expose him. The fire did a great deal of damage, and it exposed nothing at all. Dewdrop Burrow asked you to leave and not come back.</p><p>Now you are a baker’s assistant at Crumb’s Bakery in Bramblewick, keeping the ovens hot with fire magic. It is honest work, and the bread is very good. You are also still watching the goblins, because somebody has to.</p><h3>What you gained</h3><ul><li><strong>Training:</strong> Arcana and Enchanting (your father’s library, read cover to cover), Elemental Spellcraft (fire mostly, and the bakery ovens have never been hotter), Science (you have studied economics, in a manner of speaking), Talisman Weapons (a League lantern-rod you forgot to give back), and Diplomacy (a Provost’s son is taught to talk at League dinners, and you still use it to explain the conspiracy).</li><li><strong>Knowledge:</strong> Artifacts and Legends. You know the League’s collections by heart, and every old story about goblins wearing other people’s faces.</li><li><strong>Talents:</strong> Rune: Flame (it got you exiled, and it keeps the bread rising), Refocus (calming down after you have explained the conspiracy again), and Recognize Spellcraft (you can spot an illusion, which proves goblins could be using them).</li></ul><h3>Hooks</h3><ul><li>What really is in the Warden’s cellar? You still think something is down there.</li><li>Your father has never written. Or maybe he has, and the letters were intercepted.</li><li>The goblins have taken your employer and your oven, exactly as you warned everyone they would.</li><li>Nobody knows what Krip is. You have a theory.</li></ul>",
+    "training": [
+      "arcana",
+      "science",
+      "talisman",
+      "elemental",
+      "enchanting",
+      "diplomacy"
+    ],
+    "talents": [
+      {
+        "item": "Compendium.crucible.talent.Item.runeFlame0000000",
+        "level": 0
+      },
+      {
+        "item": "Compendium.crucible.talent.Item.refocus000000000",
+        "level": 0
+      },
+      {
+        "item": "Compendium.crucible.talent.Item.recognizespellcr",
+        "level": 0
+      }
+    ],
+    "identifier": "exiledFirebrand",
+    "ui": {
+      "color": "#7ad6d0"
+    },
+    "knowledge": [
+      "artifacts",
+      "legends"
+    ],
+    "languages": [
+      "common"
+    ]
+  },
+  "_id": "4oXtqk1GaKdFMRwY",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1795987886829,
+    "modifiedTime": 1795987886829,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!4oXtqk1GaKdFMRwY"
+}

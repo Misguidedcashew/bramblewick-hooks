@@ -1,0 +1,39 @@
+{
+  "name": "Mabberly's Meeting Minutes",
+  "img": "icons/sundries/books/book-embossed-steel-brown.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "mabberlysMinutes",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>A bundle of village meeting minutes in a spidery, careful hand, found in a cubby in the bell tower. The last entry:</p><blockquote style=\"border-left:3px solid #6E2A47;padding:.3em .8em;font-style:italic\">Meeting called. Present: R. Mabberly. Apologies: everyone else. Item 1: the roofs. Item 2: the road. Item 3: the bridge. Letter sent to Larkspire. Awaiting reply.</blockquote><p>Dated eleven years ago. A later note in the margin: <em>Study roof leaking again. Letters getting damp.</em></p><p><em>Quest item: The Bell That Rings Itself.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834194,
+    "modifiedTime": 1794770834194,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "Hp11ifKwxK1ai6FP",
+  "_key": "!items!Hp11ifKwxK1ai6FP"
+}

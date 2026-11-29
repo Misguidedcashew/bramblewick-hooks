@@ -1,0 +1,39 @@
+{
+  "name": "Mabberly's Ledger",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "mabberlysLedger",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 2,
+    "description": {
+      "public": "<p>The old Reeve’s accounts. Bramblewick paid its taxes in full every year for forty years. Not one of the repairs it asked for was ever funded.</p><p><em>Quest item: The Reeve Who Never Left. Evidence against Assessor Quill.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834504,
+    "modifiedTime": 1794770834504,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "IVwk98fmrH3g24li",
+  "_key": "!items!IVwk98fmrH3g24li"
+}

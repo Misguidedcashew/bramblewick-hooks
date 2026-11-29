@@ -1,0 +1,39 @@
+{
+  "name": "Pipkin's Sketchbook",
+  "img": "icons/sundries/books/book-embossed-gold-red.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "pipkinsSketchbook",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>Years of Pipkin Dewberry’s drawings: the governor, the Ploughjacks, a self-buttering crumpet, and Hoot the owl in forty poses. Dated, careful, unmistakably the work of the real inventor. </p><p><em>Quest item: The Workshop Under the Mill. Evidence for the Grand Trial.</em></p><p></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794859927624,
+    "modifiedTime": 1794859927624,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "OjUb3L9pF8rKabvm",
+  "_key": "!items!OjUb3L9pF8rKabvm"
+}

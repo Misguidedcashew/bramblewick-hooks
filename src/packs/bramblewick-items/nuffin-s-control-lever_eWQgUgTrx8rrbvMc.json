@@ -1,0 +1,39 @@
+{
+  "name": "Nuffin’s Control Lever",
+  "img": "icons/commodities/tech/cog-steel-grey.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "nuffinsControlLever",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>A red lever in a glass case, wired to every rigged governor. Nuffin’s card on the case reads: FOR THE BIG DAY. He had a spare.</p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794944751094,
+    "modifiedTime": 1794944765434,
+    "lastModifiedBy": "7Harom90Go2Qfylw"
+  },
+  "_id": "eWQgUgTrx8rrbvMc",
+  "folder": null,
+  "_key": "!items!eWQgUgTrx8rrbvMc"
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Gnomish Spanner",
+  "type": "weapon",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "system": {
+    "category": "simple1",
+    "quantity": 1,
+    "weight": 1,
+    "price": 300,
+    "quality": "fine",
+    "enchantment": "mundane",
+    "equipped": false,
+    "properties": [
+      "thrown"
+    ],
+    "description": {
+      "public": "<p>A heavy, perfectly balanced gnomish spanner. Fixes things. Also hits things.</p>",
+      "private": ""
+    },
+    "damageType": "bludgeoning",
+    "broken": false,
+    "identifier": "gnomishSpanner",
+    "invested": false,
+    "actions": [],
+    "dropped": false,
+    "slot": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794859927304,
+    "modifiedTime": 1794859927305,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ApdCGvkh2L0bBlO9",
+  "_key": "!items!ApdCGvkh2L0bBlO9"
+}

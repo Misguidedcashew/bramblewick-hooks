@@ -1,0 +1,49 @@
+{
+  "name": "Lion-Crest Heater Shield",
+  "type": "weapon",
+  "img": "icons/equipment/shield/heater-steel-worn.webp",
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "core": {}
+  },
+  "system": {
+    "category": "shieldLight",
+    "quantity": 1,
+    "weight": 6,
+    "price": 720,
+    "quality": "fine",
+    "enchantment": "mundane",
+    "equipped": false,
+    "properties": [
+      "engaging"
+    ],
+    "description": {
+      "public": "<p>A well-made heater shield bearing the lion crest of the Crown of Larkspire, left behind at Thornkeep years ago. The paint is chipped but the steel is sound.</p><p><em>Bramblewick’s Finest homebrew, adapted from Heater Shield.</em></p>",
+      "private": ""
+    },
+    "damageType": "bludgeoning",
+    "broken": false,
+    "identifier": "lionCrestShield",
+    "invested": false,
+    "actions": [],
+    "dropped": false,
+    "slot": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794769065785,
+    "modifiedTime": 1794769065785,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1dr0a4GDKTcQd0pA",
+  "_key": "!items!1dr0a4GDKTcQd0pA"
+}

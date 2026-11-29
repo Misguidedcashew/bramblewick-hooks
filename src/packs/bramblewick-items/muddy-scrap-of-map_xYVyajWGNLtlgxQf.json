@@ -1,0 +1,39 @@
+{
+  "name": "Muddy Scrap of Map",
+  "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "pipsMapScrap",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 0,
+    "description": {
+      "public": "<p>A muddy scrap torn from a larger map, initialled <strong>P.T.</strong> in one corner. Pip Thistledown of the Silver Standard carried their map. Or this is a goblin drawing of a pie. It is honestly hard to tell.</p><p><em>Found in Thornkeep’s scriptorium. Rumour, unconfirmed.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834075,
+    "modifiedTime": 1794770834075,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "xYVyajWGNLtlgxQf",
+  "_key": "!items!xYVyajWGNLtlgxQf"
+}

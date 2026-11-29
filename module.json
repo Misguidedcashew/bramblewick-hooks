@@ -1,0 +1,63 @@
+{
+  "id": "bramblewick-hooks",
+  "title": "Bramblewick's Finest: Homebrew Hooks",
+  "description": "Homebrew content and automation for Bramblewick's Finest (Crucible): custom backgrounds, the Goblin taxonomy, quest items and loot, plus talent automation for The Wizard's Curse.",
+  "version": "1.1.0",
+  "authors": [
+    {
+      "name": "Mark"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "crucible",
+        "type": "system"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/hooks.js"
+  ],
+  "packs": [
+    {
+      "name": "bramblewick-character-options",
+      "label": "Bramblewick Character Options",
+      "path": "packs/bramblewick-character-options",
+      "type": "Item",
+      "system": "crucible",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bramblewick-items",
+      "label": "Bramblewick Items & Quest Items",
+      "path": "packs/bramblewick-items",
+      "type": "Item",
+      "system": "crucible",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Bramblewick's Finest",
+      "sorting": "a",
+      "packs": [
+        "bramblewick-character-options",
+        "bramblewick-items"
+      ]
+    }
+  ],
+  "url": "https://github.com/Misguidedcashew/bramblewick-hooks",
+  "manifest": "https://raw.githubusercontent.com/Misguidedcashew/bramblewick-hooks/main/module.json",
+  "download": "https://github.com/Misguidedcashew/bramblewick-hooks/raw/main/module.zip"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Thornkeep Garrison Ledger",
+  "img": "icons/sundries/books/book-worn-brown.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "garrisonLedger",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 2,
+    "description": {
+      "public": "<p>The old garrison’s records. Every pay request to Larkspire came back as an invoice. The final entry reads:</p><blockquote style=\"border-left:3px solid #6E2A47;padding:.3em .8em;font-style:italic\">Told to consider the Thornwood a local matter. Leaving.</blockquote><p><em>Evidence of Larkspire’s neglect; useful against Assessor Quill at the Fair.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834114,
+    "modifiedTime": 1794770834114,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "d5axXwnMqTXYBeON",
+  "_key": "!items!d5axXwnMqTXYBeON"
+}

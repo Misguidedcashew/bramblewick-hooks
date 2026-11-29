@@ -1,0 +1,39 @@
+{
+  "name": "Pipkin’s Governor Key",
+  "img": "icons/sundries/misc/key-steel.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "pipkinsGovernorKey",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>A small brass key on a green ribbon, cut by Pipkin from his Governor Drawings. Turned in the governor socket of any Ploughjack, it tells the machine to slow down and stop. Worth 2 Readiness in the siege.</p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794944750985,
+    "modifiedTime": 1794944765374,
+    "lastModifiedBy": "7Harom90Go2Qfylw"
+  },
+  "_id": "q71QJJwuHH2uYWew",
+  "folder": null,
+  "_key": "!items!q71QJJwuHH2uYWew"
+}

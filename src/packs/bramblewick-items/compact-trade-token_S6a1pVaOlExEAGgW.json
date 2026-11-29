@@ -1,0 +1,39 @@
+{
+  "name": "Compact Trade Token",
+  "img": "icons/sundries/books/book-embossed-steel-brown.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "compactTradeToken",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 1,
+    "description": {
+      "public": "<p>A brass token stamped with the Ferrow River Compact’s barge mark, given by Wren Osgood. Compact traders sell to the bearer at a 10% discount and will carry messages along the river.</p><p><em>Bramblewick’s Finest homebrew, adapted from Book.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794769065893,
+    "modifiedTime": 1794769065893,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "S6a1pVaOlExEAGgW",
+  "_key": "!items!S6a1pVaOlExEAGgW"
+}

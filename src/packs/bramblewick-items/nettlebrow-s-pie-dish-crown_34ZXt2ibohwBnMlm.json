@@ -1,0 +1,42 @@
+{
+  "name": "Nettlebrow's Pie-Dish Crown",
+  "type": "accessory",
+  "img": "icons/equipment/head/helm-norman-simple-leather.webp",
+  "system": {
+    "identifier": "nettlebrowsCrown",
+    "category": "clothing",
+    "quantity": 1,
+    "weight": 1,
+    "price": 250,
+    "quality": "standard",
+    "broken": false,
+    "enchantment": "mundane",
+    "equipped": false,
+    "invested": false,
+    "properties": [],
+    "description": {
+      "public": "<p>A gilded pie dish worn upside down as a crown by Boss Nettlebrow of Thornkeep. Worth a few coins to a collector, and every goblin of Thornkeep recognises it on sight. <strong>While equipped, you gain a Boon on Intimidation and Diplomacy checks while targeting a goblin.</strong></p><p><em>Bramblewick’s Finest homebrew, adapted from Helm.</em></p>",
+      "private": ""
+    },
+    "actions": []
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794769065807,
+    "modifiedTime": 1794769065807,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "34ZXt2ibohwBnMlm",
+  "_key": "!items!34ZXt2ibohwBnMlm"
+}

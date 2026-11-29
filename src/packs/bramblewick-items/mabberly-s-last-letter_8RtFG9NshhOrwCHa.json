@@ -1,0 +1,39 @@
+{
+  "name": "Mabberly's Last Letter",
+  "img": "icons/sundries/documents/document-letter-blue.webp",
+  "type": "loot",
+  "system": {
+    "identifier": "mabberlysLastLetter",
+    "category": "other",
+    "enchantment": "mundane",
+    "quality": "standard",
+    "price": 0,
+    "quantity": 1,
+    "weight": 0,
+    "description": {
+      "public": "<p>The letter Mabberly was writing when he died, signed but never sealed:</p><blockquote style=\"border-left:3px solid #6E2A47;padding:.3em .8em;font-style:italic\">To the Crown of Larkspire. Sirs. I write again regarding the roofs, the road and the bridge. I have written before. I shall write again. Bramblewick has paid what it owes, every year, without fail; it asks only that the Crown do likewise. I therefore recommend that the parish be granted the keeping of its own repair funds, since it has shown it can be trusted with money, which is more than I can say for the post. Your obedient servant, R. Mabberly, Reeve.</blockquote><p><em>Quest item: The Reeve Who Never Left and The Bramblewick Fair. Read aloud at the Harvest Address, it leaves Quill with no answer.</em></p>",
+      "private": ""
+    },
+    "broken": false,
+    "properties": []
+  },
+  "folder": null,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1794770834546,
+    "modifiedTime": 1794770834546,
+    "lastModifiedBy": "7Harom90Go2Qfylw",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "8RtFG9NshhOrwCHa",
+  "_key": "!items!8RtFG9NshhOrwCHa"
+}
