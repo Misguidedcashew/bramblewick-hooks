@@ -17,6 +17,12 @@ npm install
 npm run build:packs
 ```
 
-## Releasing
+## Installing and updating
 
-Bump `version` and `download` in `module.json`, then attach `module.json` and `module.zip` (containing `module.json`, `scripts/` and `packs/`) to a GitHub release tagged `v<version>`.
+Manifest URL: `https://raw.githubusercontent.com/Misguidedcashew/bramblewick-hooks/main/module.json`
+
+To ship a change: bump `version` in `module.json`, rebuild `module.zip` (it holds `module.json`, `scripts/` and `packs/`), and commit both to `main`. Foundry picks up the new version from the manifest.
+
+```
+zip -r module.zip module.json scripts packs -x 'packs/*/LOCK' 'packs/*/LOG*'
+```
