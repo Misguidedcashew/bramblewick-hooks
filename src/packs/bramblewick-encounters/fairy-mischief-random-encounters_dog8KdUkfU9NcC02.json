@@ -1,0 +1,802 @@
+{
+  "_id": "dog8KdUkfU9NcC02",
+  "_key": "!journal!dog8KdUkfU9NcC02",
+  "name": "Fairy Mischief — Random Encounters",
+  "pages": [
+    {
+      "_id": "fCRICnurW4p0Zu99",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.fCRICnurW4p0Zu99",
+      "name": "How to Use & Fairy Rules",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Twenty non-combat fairy encounters for the wilds of Alderwyn. None of them is a fight. Fairies want attention, a laugh, a bargain or something shiny, and every encounter can be solved by talking, playing along, trading or being clever.</p><h2>Using the table</h2><p>Roll on <strong>Fairy Mischief (d20)</strong> whenever a region's encounter table sends you here. Each entry notes the regions it suits best, but most work anywhere outdoors. If a result doesn't fit where the party is (a bridge with no river nearby), reroll or shift the details.</p><p>Each encounter takes 10 to 20 minutes at the table. The DCs are suggestions: <strong>Easy 12, Moderate 15, Hard 18.</strong> Use Group Checks where the whole party is involved.</p><h2>What fairies are like</h2><ul><li>About a hand high, with moth or dragonfly wings. They dress in whatever they can find: acorn caps, thistledown, a beetle shell for a breastplate, a stolen button for a shield.</li><li><strong>They can't be fought.</strong> Swat, stab or shoot one and it bursts into a puff of thistledown, then reappears a moment later somewhere annoying (on your head, in your pack, inside your helmet) and is now offended.</li><li><strong>They never tell a plain lie,</strong> but they love a technicality. Anything a fairy says is true in the most unhelpful way possible.</li><li><strong>Fair is fair.</strong> A gift must be answered with a gift, and a bargain, once struck, is binding. Break one and the fairy lays a Petty Curse (below).</li><li><strong>Cold iron</strong> makes them sneeze and keeps them at arm's length. Holding out an iron horseshoe or a smith's nail makes a fairy back off, but it's very rude, and they remember.</li><li>They are dreadful gossips. They know a little about everything and will happily tell you all of it, slightly wrong.</li><li><strong>The Silver Standard:</strong> fairies love to tease about the missing heroes. \"Oh, we know <em>exactly</em> where they are,\" says every fairy. \"They're lost.\" That is all they ever say about it.</li></ul><h2>d6 Petty Curses</h2><p>For breaking a bargain, insulting a fairy, or swatting one. Each lasts until the next dawn, or until the hero apologises out loud to the nearest flower.</p><ol><li>Your bootlaces come undone every time you stand up.</li><li>Everything you say comes out as a question? Even when you're sure?</li><li>A small, enthusiastic bird follows you around and sings whenever you try to be quiet (one bane on Stealth checks).</li><li>Your food tastes faintly of cabbage. All of it. Even the cake.</li><li>Your hair or feathers stand straight up and will not lie flat, whatever you do.</li><li>You can't stop humming the same four notes. Everyone else starts humming them too.</li></ol><h2>d6 Fairy Gifts</h2><p>For winning a game, keeping a bargain, or simply being good company.</p><ol><li>A thimble of dew that cures a hangover or one bout of hiccups.</li><li>An acorn that, planted at a campsite, makes the ground soft and dry for one night (the party wakes well rested).</li><li>A tiny silver bell. Ring it and a fairy turns up within the hour to answer one question, truthfully but unhelpfully.</li><li>A pocket of the hero's pack that is always slightly warm. Excellent for pies.</li><li>A four-leaf clover. Once, the hero may reroll one die on a skill check. Then it wilts.</li><li>Directions. The party's next day of travel in this region takes half the usual time, because a fairy shows them all the shortcuts.</li></ol><h2>GM note</h2><p><em>Fairies are new to Alderwyn's canon (added December 2026). Their rules above, and the fairy names in these encounters, are my invention. Change anything you like.</em></p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "WIVlgEBjxytNhARE",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.WIVlgEBjxytNhARE",
+      "name": "1. The Toll Toadstool",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Any woodland: the Thornwood, the Whisperwood, the Tinker's Weald, the Pink Acre.</p><h2>Read aloud</h2><blockquote><p>The path ahead runs straight through a ring of white-spotted toadstools, each about knee high. They're too neat to be natural, spaced like the posts of a fence. On the biggest one sits a fairy no taller than your hand, wearing an acorn cap and holding a pine needle like a pike. She bangs the butt of it on the toadstool three times.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Bramble Tollwick:</strong> “Halt! This is a toll ring, by order of me. Nobody passes without paying the toll.”</li><li><strong>Bramble Tollwick:</strong> “Gold? Pfah. What would I do with gold? It's heavier than I am. The toll is one compliment each. A <em>good</em> one. To me.”</li><li><strong>Bramble Tollwick:</strong> “\"Nice hat\"? That's it? I made this hat. Out of an acorn. With my <em>teeth</em>. Try again.”</li><li><strong>Bramble Tollwick:</strong> “Oh, that's lovely. Say it again, slower, so I can remember it.”</li><li><strong>Bramble Tollwick (if they try to walk round):</strong> “Walk round, then. It's a big ring. It goes all the way round the wood. You'll be back here by teatime.”</li></ul><h2>Running it</h2><p>Each hero must pay the toll with a compliment. Let the players actually say them. A good one passes; a lazy one gets sent back to try again. A hero who struggles can roll <strong>Performance or Diplomacy (DC 12)</strong> to come up with something flowery.</p><p>If the party tries to go around the ring, they find themselves walking back into it from the other side, however they go. Stepping over it gives the same result.</p><p><strong>If everyone pays:</strong> Bramble bows and waves them through, and gives the hero with the best compliment a <strong>Fairy Gift</strong> (roll d6).</p><p><strong>If anyone is rude:</strong> that hero gets a <strong>Petty Curse</strong> and Bramble lets them pass anyway, \"so everyone can see.\"</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "IvcgleacdNwrt9YD",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.IvcgleacdNwrt9YD",
+      "name": "2. The Boots in the Tree",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Any overnight camp, anywhere.</p><h2>Read aloud</h2><blockquote><p>You wake to find that everyone's boots are gone. After a short and grumpy search you spot them hanging from the branches of a tree at the edge of camp, tied together by the laces in one long string, like bunting. There's a smell of fresh bread. Someone has left a neat row of tiny, very well-made shoes on a flat stone by the fire, each about the size of a thumbnail.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Pip Laceleaf (from the branches):</strong> “Morning! We swapped. Fair's fair. Those are excellent shoes, those are. Best stitching in the wood.”</li><li><strong>Pip Laceleaf:</strong> “Too small? Well, <em>yours</em> were too big for us, and you don't hear us complaining. We had to wear them six to a boot.”</li><li><strong>Pip Laceleaf:</strong> “I'll swap back, but it's got to be a swap. Something for something. That's the rule.”</li><li><strong>Pip Laceleaf (on getting something good):</strong> “Ooh! Done. Down they come. Mind your heads.”</li></ul><h2>Running it</h2><p>The boots hang about twenty feet up. A hero can climb for them (<strong>Athletics, DC 15</strong>), but each boot is tied to the next in a long knotted chain, and untangling the whole lot takes an hour (<strong>Athletics or Stealth, DC 12</strong>, to do it in half the time).</p><p>The easy way is to trade. Pip wants something small and interesting: a button, a ribbon, a song, a spoon, a piece of pie. Anything given freely works. The fairy shoes go back on the stone.</p><p><strong>If the party trade:</strong> the boots come down, each laced a little more neatly than before. Pip leaves one tiny shoe behind as a keepsake.</p><p><strong>If the party take the boots back without trading:</strong> the hero who climbed gets a <strong>Petty Curse</strong> (roll d6; the bootlaces one is especially fitting).</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "zSQvDOK3NUDB8LWB",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.zSQvDOK3NUDB8LWB",
+      "name": "3. The Riddle on the Stile",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Farmland and lanes: the Larkspire Vale, the Buttercombe Downs, the Clovermere Lowlands, the Bluehollow Wolds.</p><h2>Read aloud</h2><blockquote><p>The lane crosses a field wall by way of a wooden stile. Sitting on the top step, swinging his legs, is a fairy in a coat made from a single red leaf. He has a reed pipe tucked behind one ear and a smug look. As you get close he stands up on the stile and spreads his arms to block it, which doesn't block very much.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Tumble Hayseed:</strong> “Stop! You may not cross until you answer my riddle. That's the law. I'm not sure whose, but it is.”</li><li><strong>Tumble Hayseed:</strong> “Here it is. \"I have a face but never smile. I have hands but never wave. I live in the hall of the Muddy Boot and I tell you when it's time to go home, and you never listen.\" What am I?”</li><li><strong>Tumble Hayseed (on the right answer, a clock):</strong> “Hmph. Somebody's been in a tavern. All right, here's a harder one.”</li><li><strong>Tumble Hayseed:</strong> “\"The more of me you take, the more of me you leave behind.\" What am I?”</li><li><strong>Tumble Hayseed (on the right answer, footsteps):</strong> “Yes, yes, footsteps. Fine. Go on, cross. You're very clever and I don't like it.”</li><li><strong>Tumble Hayseed (on a wrong answer):</strong> “Wrong! Ha! Now you have to ask <em>me</em> one. If I get it, you go round by the gate. It's a mile.”</li></ul><h2>Running it</h2><p>Let the players answer the riddles themselves. If they're stuck, a hero can roll <strong>Society or Awareness (DC 15)</strong> for a hint.</p><p>If they get one wrong, they must ask Tumble a riddle back. He's dreadful at riddles. Any riddle the players ask stumps him, and he gets crosser and crosser guessing (\"Is it a goat? It's a goat. It's <em>always</em> a goat.\")</p><p><strong>If the party win:</strong> Tumble lets them over the stile and, sulking, gives them a <strong>Fairy Gift</strong> (roll d6).</p><p><strong>If they climb over the wall instead:</strong> that's allowed, technically. Tumble follows them for the rest of the day asking riddles.</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "7jpj9H3sACBUL5v2",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.7jpj9H3sACBUL5v2",
+      "name": "4. The Pie Thieves",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Anywhere the party is carrying food. Best when someone has packed something nice.</p><h2>Read aloud</h2><blockquote><p>When you stop to eat, the food bag is lighter than it should be. A whole pie is gone, and so is a wedge of cheese and the good bread. In their place someone has left a neat line of crumbs leading off into the long grass, and next to the bag is a slip of birch bark with writing on it in very small, very careful letters. It reads: IOU.</p></blockquote><h2>Dialogue</h2><ul><li><strong>A tiny voice from the grass:</strong> “Shh! They're coming! Look busy!”</li><li><strong>Mossy Crumblewing (mouth full):</strong> “Ah. Hello. This isn't what it looks like. It's <em>exactly</em> what it looks like, but it isn't.”</li><li><strong>Mossy Crumblewing:</strong> “We left an IOU! That's proper. That's how the big folk do it. We saw a man in Mistlewade do it and nobody hit him at all.”</li><li><strong>Mossy Crumblewing:</strong> “Whoever made this pie, we would like to speak to them about a position as cook to the Midsummer Court. The pay is dew and compliments.”</li><li><strong>Mossy Crumblewing:</strong> “What do we owe you? We owe you a favour. A proper one. Say \"Mossy, I'm calling in the pie\" and we'll come.”</li></ul><h2>Running it</h2><p>The crumbs lead fifty yards into the grass, to where a dozen fairies are holding a feast on an upturned flowerpot. The pie is mostly gone. They are very full and very happy.</p><p>The fairies can't pay in coin, but they'll owe a <strong>Pie Favour</strong>: once, the party can call Mossy by name and the fairies will do one small job (fetch something small, carry a message, distract a guard, untie a knot).</p><p>If the cook is praised, the fairies insist on a recipe. If the cook gives one, Mossy throws in a <strong>Fairy Gift</strong> as well.</p><p><strong>If the party are angry:</strong> the fairies apologise, sincerely and at great length, and leave a pile of wild strawberries the next morning. No curse; they know they were in the wrong.</p><h2>If these heroes are there</h2><ul><li><strong>Diesa:</strong> she packs one more day of food than anyone expects. It's her extra day of food that's gone.</li></ul>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "KpmbagnZA291Y0vz",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.KpmbagnZA291Y0vz",
+      "name": "5. The Wrong Signpost",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Any road with a signpost or milestone, especially busy roads like the ones round Larkspire and Mistlewade.</p><h2>Read aloud</h2><blockquote><p>At a crossroads, a wooden signpost points four ways. The arms say: LARKSPIRE, MISTLEWADE, THIS WAY, and NOT THAT WAY. You follow the road you wanted. An hour later you come to a crossroads with a wooden signpost. The arms say: LARKSPIRE, MISTLEWADE, THIS WAY, and NOT THAT WAY. There is a fairy sitting on top of it now, eating a blackberry.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Whirligig Fern:</strong> “Lost? Everyone's lost round here. It's very popular. A whole troop of shiny heroes came through months ago. Never seen anybody so lost.”</li><li><strong>Whirligig Fern:</strong> “I didn't <em>move</em> the signpost. I moved the road. Different thing entirely.”</li><li><strong>Whirligig Fern:</strong> “I'll put it back if you play a game with me. It's called \"Which Way\". I point, you guess if I'm telling the truth. Fairies never lie, you know. Not ever. Hardly.”</li><li><strong>Whirligig Fern (pointing):</strong> “Larkspire is that way. (She's pointing at the sky.) Well, it <em>is</em>. If you go far enough. Round the world.”</li></ul><h2>Running it</h2><p>The party is walking in a small loop. Leaving the road doesn't help: the wood bends them back to the same signpost. A hero who studies the loop can work out how it's done (<strong>Arcana, DC 15</strong>): the fairy has tied the two ends of the road together with a long braid of grass by the ditch. Cutting the braid breaks the loop, and Whirligig is furious that they found it.</p><p>Or play \"Which Way\". Whirligig points and makes a statement that is always technically true and completely unhelpful. The party must find the useful truth in it (<strong>Awareness or Wilderness, DC 15</strong>, or let the players puzzle it out). Three right answers and she unties the road.</p><p><strong>However it ends,</strong> the party has lost about two hours (move the World Weave clock on).</p><p><strong>If they win the game:</strong> a <strong>Fairy Gift</strong>. Roll, or just give result 6 (shortcuts).</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "CSEkgQMMfDgWCK8X",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.CSEkgQMMfDgWCK8X",
+      "name": "6. The Talking Cow",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Farmland: the Buttercombe Downs, the Clovermere Lowlands, the Larkspire Vale, Linnet Isle.</p><h2>Read aloud</h2><blockquote><p>A farmer in a straw hat is standing at the edge of her field, holding a pitchfork and staring at one of her cows. The cow is staring back at her. It's a brown and white cow, a perfectly ordinary cow, except that as you get close you hear it speak, in the deep, slow, booming voice of a very important man.</p></blockquote><h2>Dialogue</h2><ul><li><strong>The cow:</strong> “IT HAS BEEN DECREED. That this field. Is now. The property. Of the cow.”</li><li><strong>Farmer Hettie Burrcombe:</strong> “She's been like this since breakfast. Started with \"good morning\" in a lovely little voice. Now it's all decrees. She's taxed the hens.”</li><li><strong>The cow:</strong> “THE HENS WILL PAY. ONE EGG. EACH. TO THE COW.”</li><li><strong>Farmer Hettie Burrcombe:</strong> “If the Duke's men hear her, I'll be hanged for treason, or the cow will. Can you sort it out? I can pay you in butter.”</li><li><strong>A tiny voice from the cow's ear (once found):</strong> “Oh, rats. Hello. I was only practising my Duke. Isn't it good? Do it again, Clover. Go on. Moo the bit about the tax.”</li></ul><h2>Running it</h2><p>The voice is a fairy, Dandle Wickthrop, lying in the cow's ear and doing impressions. Spotting him takes <strong>Awareness (DC 15)</strong>, or anyone who checks the cow's ears finds him. Chasing him off the cow without hurting her takes a bit of care.</p><p>Dandle does impressions of anyone. He's seen the Duke's heralds and does a good Duke Pomfrey. If the party has met him before, he'll do one of them too.</p><p><strong>The fix:</strong> ask nicely, trade, or persuade (<strong>Diplomacy, DC 12</strong>). Dandle agrees to stop if someone gives him a new voice to learn. Let a player do their best accent.</p><p><strong>Reward:</strong> Hettie gives the party a crock of butter, a wheel of cheese and her undying gratitude. The cow occasionally says \"decreed\" for the rest of her life.</p><p><em>The \"It Has Been Decreed\" line is the motto of the Crown of Larkspire.</em></p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "rwR4XtgkYte0MRaG",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.rwR4XtgkYte0MRaG",
+      "name": "7. The Fairy With Hiccups",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Anywhere. Good for quiet moments in woods or meadows.</p><h2>Read aloud</h2><blockquote><p>A fairy in a dress made of a single foxglove flower comes zigzagging through the air towards you, clearly not in control of where she's going. Every few seconds she gives a loud hiccup, and every time she does, something nearby changes colour. A patch of grass turns bright orange. A stone turns lilac. Then she hiccups again, and one of you turns green.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Fennelope Twitch:</strong> “Oh no! Oh no, I'm so sorry. <em>Hic.</em> Sorry! I've had them since Thimbleday. <em>Hic.</em>”</li><li><strong>Fennelope Twitch:</strong> “I've tried holding my breath. I've tried standing on my head. I tried drinking a raindrop upside down and I nearly drowned.”</li><li><strong>Fennelope Twitch:</strong> “Can you help? Please? Before I turn the whole wood purple? The Queen will be furious. <em>Hic.</em> She likes green.”</li><li><strong>Fennelope Twitch (cured):</strong> “...Oh! It's stopped! It's stopped! You lovely enormous lumps! Hold still, I'll turn you back.”</li></ul><h2>Running it</h2><p>Each hiccup turns one random thing a new colour: a hero's hair, someone's cloak, a horse, a pack. Roll for who it hits every minute or so. The colours last until Fennelope's cured, then she can undo them.</p><p>Let the players come up with cures. Any sensible or silly idea can work with a roll: giving her a fright (<strong>Intimidation or Deception, DC 15</strong>), a spoonful of honey or sugar, getting her to drink from the far side of a cup, or tickling (<strong>Performance, DC 12</strong>). Two failed attempts and a hero is stuck bright blue until dawn.</p><p><strong>If they cure her:</strong> Fennelope turns everything back, except one thing she thinks looks better in its new colour (the GM picks), and gives a <strong>Fairy Gift</strong>.</p><p><strong>If they give up:</strong> she bobs off, still hiccuping. Everything changed stays changed until dawn.</p><h2>If these heroes are there</h2><ul><li><strong>Krip:</strong> he can tell straight away that the colour changes are real magic, not a trick. The fairies are delighted by a bird-man and keep asking if he can lay eggs.</li></ul>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "RMceU3MQ9XulvTb3",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.RMceU3MQ9XulvTb3",
+      "name": "8. What's Your Name?",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Anywhere quiet: a woodland path, a riverbank, a meadow at dusk.</p><h2>Read aloud</h2><blockquote><p>A small voice calls out to you from a dog rose bush by the path. Peering in, you see a fairy sitting on a rosehip with a tiny notebook made of leaves bound with spider silk, and a quill made from a single feather barb. She looks at you with great interest and licks the tip of her quill.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Wisp Underbriar:</strong> “Hello! I'm making a list. Of names. I collect them. What's yours? Your <em>whole</em> name. The real one.”</li><li><strong>Wisp Underbriar:</strong> “I've got a goblin, three millers, a duke's cousin and a very sad bear. I haven't got any of you yet.”</li><li><strong>Wisp Underbriar (if given a true full name):</strong> “Lovely! I'll write that down. I'll call it sometimes, when I'm bored. Just to see you jump.”</li><li><strong>Wisp Underbriar (if given a nickname or false name):</strong> “Hmm. That's not your real name, is it? It's a <em>nice</em> one. I'll keep it anyway.”</li><li><strong>Wisp Underbriar (when a hero wants their name back):</strong> “Back? Names aren't for giving <em>back</em>. Well... I <em>might</em> swap it. For a better one. A secret one. Something nobody else knows about you.”</li></ul><h2>Running it</h2><p>Anyone who knows the old stories (<strong>Arcana or Society, DC 12</strong>) knows not to give a fairy your true name. Nicknames, titles and made-up names are all fine, and Wisp accepts them happily.</p><p><strong>If a hero gives their full true name:</strong> for the next week, they hear it whispered at odd moments: when they're trying to sneak, when they're about to fall asleep, in the middle of a speech. It's harmless but maddening. Once per session the GM may use it to give that hero one bane on a Stealth check.</p><p><strong>Getting it back:</strong> trade Wisp a secret. The player should say something true about their character that the rest of the party doesn't know. Wisp crosses out the name and gives them a <strong>Fairy Gift</strong> (result 3, the silver bell, is a good fit).</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "CdhNoxLyi225uaJl",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.CdhNoxLyi225uaJl",
+      "name": "9. The Magpie Market",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Woodlands and hedgerows anywhere. Good if a hero carries something shiny or treasured.</p><h2>Read aloud</h2><blockquote><p>You don't notice anything's wrong until one of you goes to check their belongings. Something is missing: the shiniest thing they own. A trail of glitter, no wider than a thread, leads off the path to an old hollow log. Inside the log, lit by glow-worms in jars, is a market. Dozens of fairies are haggling over a hundred stolen things laid out on leaves: buttons, keys, spoons, rings, a monocle, and right in the middle, on a velvet cushion made from a mouse's ear, your missing thing.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Glint Silverspoon (the stallholder):</strong> “Welcome, welcome! Big customers! Lovely. Everything you see is for sale. Everything was very honestly found.”</li><li><strong>Glint Silverspoon:</strong> “That? Ah, sir has a good eye. That is a rare piece. Very rare. Only one in the world. I couldn't let it go for less than... three spoons, a song, and a lock of your hair.”</li><li><strong>Glint Silverspoon (if told it's theirs):</strong> “Yours? Was it? Well, it was. Now it's mine. That's how finding works. I found it. In your pack. It's a very good place to find things.”</li><li><strong>Glint Silverspoon (when the haggling's done):</strong> “A pleasure doing business! Come back any time. Bring more shiny things. Bring them <em>loosely</em>.”</li></ul><h2>Running it</h2><p>The item can be haggled back (<strong>Diplomacy or Deception, DC 15</strong>). The opening price is silly: three spoons, a song and a lock of hair. A good haggle brings it down to just one of those. A great one gets Glint to throw in something extra from the stall (roll a <strong>Fairy Gift</strong>).</p><p>Snatching it back is easy, but every fairy in the market screams \"THIEF!\" at the top of its tiny voice, and the snatcher gets a <strong>Petty Curse</strong>.</p><p><strong>Shopping:</strong> the stall has odd things for sale if the party wants to browse: a key to an unknown door, a single fine glass earring, a brass button from a Silver Standard uniform (the fairies don't know where they got it and swear it was \"lying about\"), and a silver thimble worth a few coins.</p><p><em>The Silver Standard button is a red herring and a nice jolt for the players. Fairies find buttons everywhere.</em></p><h2>If these heroes are there</h2><ul><li><strong>Kleeia:</strong> if she has a family ring, a seal or a noble trinket, that's what goes missing.</li></ul>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "j3RR1ZNxwBJZlqtB",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.j3RR1ZNxwBJZlqtB",
+      "name": "10. The Fairy Wedding",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Woodland clearings and meadows, at dusk: the Whisperwood, the Thornwood, the Pink Acre, the Clovermere Lowlands.</p><h2>Read aloud</h2><blockquote><p>As the light starts to go, you hear music: tiny fiddles and pipes, and a lot of laughing. In a clearing ahead, ringed with glow-worms and hung with bunting made from petals, about a hundred fairies are holding a wedding. There's a long table made from a fallen branch, a cake made from a single blackberry, and a band of crickets. The music stops dead when they see you. A hundred tiny faces turn your way. Then a very old fairy in a cobweb shawl flies straight up to you, beaming.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Granny Rosehip (the bride's grandmother):</strong> “Guests! Big guests! Oh, it's good luck, big guests at a wedding. Come in, come in, mind the table.”</li><li><strong>Granny Rosehip:</strong> “Now. Every guest brings a present and every guest dances. That's the rule. You've not brought a present? Well. You'll have to sing one, then.”</li><li><strong>Thistle, the bride:</strong> “Don't let Gran bully you. Just one dance. Maybe two. Do you know the Hedgehog Hop?”</li><li><strong>Burdock, the groom:</strong> “Have you got any cake? Proper cake? Gran made this one and I'm scared to cut it.”</li><li><strong>Granny Rosehip (as they leave):</strong> “Don't look back on your way out! It's bad luck. And mind the time.”</li></ul><h2>Running it</h2><p><strong>A present:</strong> a small gift, a song, or a toast. Let the players say the toast or sing the song. The fairies cheer anything heartfelt and boo anything dull.</p><p><strong>The dance:</strong> a <strong>Group Check (Performance or Athletics, DC 12)</strong>. On a success, the fairies carry the party around on their shoulders (as best they can) and give each hero a <strong>Fairy Gift</strong>. On a failure, the party is laughed at, kindly, and given cake anyway.</p><p><strong>Mind the time:</strong> the party feels they danced for an hour. When they leave, it's dawn. Move the World Weave clock forward by a night, and the party counts as having had a short, cheerful rest, not a full one.</p><p><strong>If a hero refuses to join in:</strong> a <strong>Petty Curse</strong>, laid with great sorrow by the bride's grandmother.</p><h2>If these heroes are there</h2><ul><li><strong>Krip:</strong> the bride's mother wants the bird-man to sing at the reception, and won't take no for an answer.</li><li><strong>Diesa:</strong> the wedding cake is a single blackberry. If she offers to bake a proper one, she's guest of honour.</li></ul>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "89P9Yb1bGJxR297S",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.89P9Yb1bGJxR297S",
+      "name": "11. The Bridge Troll",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Any bridge or ford: the Ferrow River, Bramble Brook, the streams of the Tinker's Weald, the Burrowdowns.</p><h2>Read aloud</h2><blockquote><p>At the bridge, a troll is waiting. At least, it's wearing a troll's coat. It's a huge, patched, mouldy brown coat with a hood, and the hood has a turnip in it with a face carved on, and two holes for eyes with something glinting behind them. The troll is about four feet tall and sways from side to side. It holds out one long sleeve, and from somewhere inside it comes a very deep voice that keeps going squeaky in the middle.</p></blockquote><h2>Dialogue</h2><ul><li><strong>The troll:</strong> “HALT. I am a TROLL. A very big troll. Pay the troll toll or the troll will... <em>(whispers inside the coat: \"what will we do?\" \"eat them!\" \"we're not eating them, they're huge\")</em> ...the troll will be very DISAPPOINTED.”</li><li><strong>The troll:</strong> “The toll is... ONE SHINY THING. Each. <em>(\"and a biscuit\")</em> And a BISCUIT.”</li><li><strong>The troll (if poked, questioned or laughed at):</strong> “Stop it! Trolls don't like being poked! <em>(\"Nettle, you're standing on my head!\" \"Well, you're wobbling!\")</em>”</li><li><strong>Nettle Underbridge (once the coat falls apart):</strong> “All right, all right. We're not a troll. We're nine fairies. Is it really obvious? We practised all week.”</li></ul><h2>Running it</h2><p>The 'troll' is nine fairies standing on each other's shoulders inside an old coat. Anyone who looks carefully can tell (<strong>Awareness, DC 12</strong>). Poke it, tickle it, or shout \"BOO!\" and it falls apart in a heap of coat, turnip and complaining fairies.</p><p><strong>The nice option:</strong> play along. Pay the shiny thing and the biscuit, be very scared, and the fairies are so thrilled that they show the party a dry, hidden ford upstream that saves time (treat as a <strong>Fairy Gift</strong>, result 6).</p><p><strong>The clever option:</strong> an Intimidation or Deception check (<strong>DC 15</strong>) to persuade the 'troll' that a <em>bigger</em> troll is coming. The coat bolts, screaming.</p><p><strong>If the party just knock the coat over:</strong> the fairies are embarrassed but not cursing. They will, however, follow at a distance doing troll voices all day.</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "MFpBPx2FyukyGWZX",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.MFpBPx2FyukyGWZX",
+      "name": "12. The Overnight Improvements",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Any overnight camp.</p><h2>Read aloud</h2><blockquote><p>In the morning, something is different about your gear. It takes a moment to work out what. Somebody's sword has a daisy chain wound neatly round the hilt. A pack has grown an extra pocket, beautifully stitched. Someone's hat has primroses growing out of the brim, real ones, with roots. A cooking pot has been polished so hard you can see your face in it. Sitting on a log by the dead fire, three fairies are watching you very closely, with hopeful faces.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Tansy Bindweed:</strong> “Well? Well? Do you like them? We worked <em>all night</em>.”</li><li><strong>Tansy Bindweed:</strong> “The pocket's my favourite. It's for keeping nothing in. It's always empty, however much you put in. Isn't that clever?”</li><li><strong>Old Hob Thimblecap:</strong> “The sword was humming flat. Very rude. I've had a word with it. It hums in tune now.”</li><li><strong>Tansy Bindweed (if the party seem unhappy):</strong> “Oh. <em>Oh.</em> You don't like them. That's... that's fine. We'll just... go and cry in a hedge.”</li></ul><h2>Running it</h2><p>Every hero finds one 'improvement'. Make them up, or use: the sword hums quietly in tune when drawn; the empty pocket (anything put in it falls out the bottom, cleaner); the flower hat; shoes that squeak in a pleasant tune; a cloak that smells of roses forever; a shield with a portrait of a fairy painted on the inside.</p><p>The fairies want praise. Specific praise. Let the players give it. A hero who's cross about it can be talked round, or roll <strong>Diplomacy (DC 12)</strong> to say thanks without sounding sarcastic.</p><p><strong>If the party are gracious:</strong> the fairies offer to undo anything the party doesn't like, and give the most gushing hero a <strong>Fairy Gift</strong>.</p><p><strong>If the party are rude:</strong> the improvements stay, and one hero gets a <strong>Petty Curse</strong>. The fairies don't do it on purpose; they're just very upset.</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "rrUkC6az2O8FqyRC",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.rrUkC6az2O8FqyRC",
+      "name": "13. The Wishing Well",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Roadside wells, village greens, farmyards, the wells of the Larkspire Vale and the Honeywell March.</p><h2>Read aloud</h2><blockquote><p>By the road there's an old stone well with a little roof and a bucket on a chain. Someone has painted a sign and nailed it to the post: WISHING WELL. ONE COIN, ONE WISH. ALL WISHES GRANTED. NO REFUNDS. When you look down, a fairy is sitting in the bucket at the bottom, on the surface of the water, with a fishing rod made from a bulrush, and a pile of coins next to her.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Merrin Deepwell (calling up the well):</strong> “Customers! Coin in the well, please, then wish. Out loud and clear. I'm a bit hard of hearing down here.”</li><li><strong>Merrin Deepwell:</strong> “All wishes granted. Exactly as wished. Not a hair different. I'm very professional.”</li><li><strong>Merrin Deepwell (to a wish for gold):</strong> “One gold! There you go. (A single gold-painted acorn shoots out of the well.) What? You said \"gold\". That's gold. Paint.”</li><li><strong>Merrin Deepwell (to a well-worded wish):</strong> “Oh, that's <em>annoyingly</em> specific. Fine. Fine! I'll have to do it properly.”</li></ul><h2>Running it</h2><p>Each wish costs one coin. Merrin grants it exactly as worded, in the most unhelpful way she can find. Let the players word their wishes and enjoy twisting them. A wish for \"a horse\" brings a horse made of straw. A wish for \"more food\" fills a hero's pack with turnips. A wish to \"find the Silver Standard\" brings a tarnished silver button and a laugh.</p><p>If a hero words a small, sensible wish very carefully (the players can do this themselves, or roll <strong>Arcana or Society, DC 18</strong>), Merrin grants it properly, sulking: a meal, a dry night's sleep, a lost thing found, a blister healed.</p><p><strong>Nothing big:</strong> Merrin can't grant anything that matters to the campaign. A wish that's too big just bounces back out of the well as a coin with \"NO\" scratched on it.</p><p><strong>If someone climbs down to grab her coin pile:</strong> she hops out of the bucket, and the hero gets very wet and a <strong>Petty Curse</strong>.</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "hWQH5pNjit0wLlMc",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.hWQH5pNjit0wLlMc",
+      "name": "14. Hide and Seek",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Woods, orchards, hay meadows: anywhere with lots of places to hide.</p><h2>Read aloud</h2><blockquote><p>Something keeps tugging at your sleeves. When you turn round, there's no one there, just a snort of tiny giggling from a bush. Then a round, freckled fairy, smaller than most, with dandelion fluff for hair, drops out of a tree in front of you and lands on his bottom. He scrambles up, very excited, and points at each of you in turn.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Puck Pennyroyal:</strong> “You're it! And you! And you're all it! Count to a hundred! No peeking!”</li><li><strong>Puck Pennyroyal:</strong> “If you find all of us before the sun goes behind that cloud, you win. If you don't, we win, and we get your hats.”</li><li><strong>Puck Pennyroyal (from somewhere):</strong> “Cold! Colder! Freezing! You're in the <em>snow</em>, you are!”</li><li><strong>Puck Pennyroyal (when found):</strong> “Aww! How did you see me? I was being a mushroom! That was my best mushroom!”</li></ul><h2>Running it</h2><p>Five fairy children hide. Each round, a hero searches one place and rolls <strong>Awareness (DC 15)</strong>, or the players say exactly where they look and the GM decides. Clever hiding spots for fairies: inside a hero's hood, disguised as a mushroom, in a bird's nest, inside a sock, under a hat.</p><p>Give the party about eight searches before the cloud covers the sun. The fairies giggle and shout \"warmer\" and \"colder\" to be helpful (and lie about it).</p><p><strong>Then it's the party's turn to hide:</strong> a <strong>Group Check (Stealth, DC 12)</strong>. The fairies are very good seekers but easily distracted by food.</p><p><strong>If the party win:</strong> each fairy found gives one tiny treasure (a shiny pebble, a snail shell, a coin, a feather, a thimble), and the best seeker gets a <strong>Fairy Gift</strong>.</p><p><strong>If the party lose:</strong> the fairies take one hat each, for one day. Then they bring them back, full of blackberries.</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "Q95632TAiBeLospm",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.Q95632TAiBeLospm",
+      "name": "15. The Terror of the Thicket",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Deep woods and dark places: the Thornwood, the Whisperwood, the Gloaming Hills, near Snaggle Hollow.</p><h2>Read aloud</h2><blockquote><p>There's a deep, rumbling growl from the trees ahead. Two great yellow eyes, each as big as a plate, open in the darkness between the trunks, and the branches crack and shake. Something huge is coming. Then the growl stops halfway, as if someone ran out of breath, and starts again a bit higher. You hear a tiny voice say \"sorry, sorry, go on\" and a tiny voice answer \"shush!\"</p></blockquote><h2>Dialogue</h2><ul><li><strong>The monster (several fairies, growling together):</strong> “GRRRAAAAH. I AM THE TERROR OF THE THICKET. I EAT ADVENTURERS FOR BREAKFAST. AND LUNCH. AND... <em>(\"say supper!\")</em> ...AND SUPPER.”</li><li><strong>The monster:</strong> “TURN BACK, OR I WILL... <em>(\"what do monsters do?\" \"munch?\")</em> ...MUNCH YOU.”</li><li><strong>Bracken Hollowmoon (caught):</strong> “Oh, don't tell anyone. We were practising. We've got a goblin coming through on Restday and we want to scare his trousers off.”</li><li><strong>Bracken Hollowmoon:</strong> “Was it scary, though? Honestly? Be honest. Not even a bit?”</li></ul><h2>Running it</h2><p>The monster is an illusion: two glow-worm lanterns for eyes, a lot of fairies shaking branches, and some growling. Seeing through it takes <strong>Arcana or Awareness (DC 15)</strong>. Heroes who don't see through it may want to run, hide or charge.</p><p><strong>If a hero charges:</strong> they crash through the branches into a heap of startled fairies and two upturned glow-worm jars. Nobody is hurt.</p><p><strong>If the party play along and run, screaming:</strong> the fairies are ecstatic. They catch up later to say sorry and give a <strong>Fairy Gift</strong> \"for being such a good audience.\"</p><p><strong>If the party help them practise:</strong> let a player coach the fairies on being scarier. They will try the new monster on the next person who comes along, and the party may hear about it later.</p><h2>If these heroes are there</h2><ul><li><strong>Ronan:</strong> a real monster hunter at last! The players may notice how very like one of his parents' staged hunts this is. Play it straight; don't let anyone say so out loud unless the players do.</li></ul>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "TxFX6gdLWlAxko4Y",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.TxFX6gdLWlAxko4Y",
+      "name": "16. Painting the Flowers",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> The Pink Acre and the Bluehollow Wolds, though it works in any meadow.</p><h2>Read aloud</h2><blockquote><p>Every flower in this meadow is the wrong colour. The buttercups are pink. The daisies are pink. A patch of nettles is pink, and so is a sleeping sheep. As you watch, a team of fairies with buckets of something that smells of crushed berries and tiny brushes made from squirrel hair flies down onto a clump of bluebells and starts painting them pink, very carefully, one petal at a time. One of them is up a ladder made of grass stalks.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Madder Brushwing (the foreman):</strong> “Mind the wet paint! Mind it! That sheep's not dry yet!”</li><li><strong>Madder Brushwing:</strong> “It's for the Queen's visit. She likes pink. She's coming on Fairday. Or the Fairday after. Or some Fairday. We've been at it since last summer and we're only on this field.”</li><li><strong>Madder Brushwing:</strong> “Want to help? We're two buckets behind. You've got lovely big hands. You could do a whole daisy in one go.”</li><li><strong>A fairy (with paint on her face):</strong> “Don't let him boss you, he's not even a proper foreman, he just has the biggest brush.”</li></ul><h2>Running it</h2><p>The party can help paint (an hour of their time). Any hero who helps rolls <strong>Performance (DC 12)</strong>: success means neat work, and Madder pins a tiny pink rosette on them that lasts for days. Failure means paint everywhere; the hero is pink until they wash in running water.</p><p><strong>The sheep:</strong> it belongs to a farmer nearby, who's going to be confused. Washing it off takes a bucket and some patience.</p><p><strong>If the party help:</strong> the whole crew gives a cheer, and the party gets a <strong>Fairy Gift</strong> \"from the Queen, probably, when she gets here.\"</p><p><em>This gives one silly reason for the pink woods. It's entirely optional; the region doesn't need an explanation.</em></p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "gPveKvY4ronwxGSQ",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.gPveKvY4ronwxGSQ",
+      "name": "17. The Odd Pedlar",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Roads and crossroads: the Larkspire Vale, the Ferrow River, the roads near Mistlewade and Tinkerdell.</p><h2>Read aloud</h2><blockquote><p>Coming the other way along the road is a pedlar's cart about the size of a shoebox, pulled by a large, bored-looking toad on a ribbon. The cart is stacked with tiny jars, bundles and boxes, and there's a painted sign on the side: FENNICK'S FABULOUS GOODS. FAIR PRICES. FAIRER THAN YOU'D THINK. The fairy driving it, in a coat with far too many pockets, pulls the toad to a stop and tips his hat.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Fennick Halfpenny:</strong> “Good day! Fine day! Are you in the market for marvels? I have marvels. Small ones. But many.”</li><li><strong>Fennick Halfpenny:</strong> “Prices? Oh, I don't take coin. Coin is so... <em>heavy</em>. I take other things. A sneeze. A favourite colour. Your second-best memory of breakfast.”</li><li><strong>Fennick Halfpenny:</strong> “No, you'll get it back. Probably. Things usually come back. Mostly in the right order.”</li><li><strong>Fennick Halfpenny (if they haggle well):</strong> “You're a hard one. Hard as a walnut. Fine! I'll throw in the toad. No, I won't, I need the toad.”</li></ul><h2>Running it</h2><p>Fennick has six things for sale. Let the players browse and haggle (<strong>Diplomacy, DC 15</strong> to knock a price down to something harmless, like a song or a joke).</p><ol><li><strong>A jar of birdsong.</strong> Opened, it fills the area with dawn chorus for a minute. <em>Price: your voice for one hour (you can only whistle).</em></li><li><strong>A bottled sneeze.</strong> Uncork it near someone and they sneeze, loudly. Excellent distraction. <em>Price: one of your sneezes. You'll find out when.</em></li><li><strong>A compass that points to the nearest pie.</strong> <em>Price: your sense of direction for a day (one bane on Wilderness).</em></li><li><strong>A pair of mouse-skin gloves</strong> that let you pick up something very hot without it burning you. <em>Price: the colour of your eyes for a week.</em></li><li><strong>A map of somewhere.</strong> It's beautifully drawn. Nobody knows where. <em>Price: your second-best memory of breakfast.</em></li><li><strong>A silver acorn.</strong> Planted, it grows into a sapling overnight. <em>Price: your name, for an hour. Nobody can remember what you're called.</em></li></ol><p>The prices are real. Whatever a hero pays, they really lose (and get back later, like Fennick says). Make it funny, not harmful.</p><p><strong>If a hero tries to steal from the cart:</strong> the toad eats their hand. Gently. It just holds it in its mouth, sadly, until they give the item back.</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "C4UhnXTG0gSfvMpF",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.C4UhnXTG0gSfvMpF",
+      "name": "18. Lantern Lights",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Marshes, rivers and lakesides at dusk: Ferrow Mere, the Ferrow River, the Clovermere Lowlands, Wishbone Isle.</p><h2>Read aloud</h2><blockquote><p>As the light fades, small lanterns appear in the reeds off to one side of the path. There are three or four of them, soft yellow lights about knee height, bobbing gently as if someone were carrying them. They move slowly away from the path, then stop, as if waiting. When nobody follows, one of the lights comes closer and you can hear a faint, tinkling voice singing a little rhyme.</p></blockquote><blockquote><p><em>\"Follow the lantern, follow the light,</em><br><em>Something is waiting, something is bright.</em><br><em>Over the reeds and under the moon,</em><br><em>Hurry up, hurry up, it'll be gone soon.\"</em></p></blockquote><h2>Dialogue</h2><ul><li><strong>Lull Marshglow (from the lantern):</strong> “Coming? It's ever so nice. Ever so worth it. Only a little way.”</li><li><strong>Lull Marshglow (as someone steps in a bog):</strong> “Mind the soft bit! Oh. Too late. Never mind, that's the soft bit done.”</li><li><strong>Lull Marshglow (at the end):</strong> “Ta-daa! Isn't it lovely? We found it. We wanted <em>somebody</em> to see it.”</li><li><strong>Lull Marshglow (if someone is cross about the bog):</strong> “Well, you weren't going to see it from the path, were you? Nothing good is ever right next to the path.”</li></ul><h2>Running it</h2><p>The lights are fairies carrying glow-worm lanterns. Following them is a muddy walk: a <strong>Group Check (Athletics or Wilderness, DC 12)</strong>. On a failure, everyone ends up wet to the knees and a pack is soaked.</p><p><strong>What they want to show the party:</strong> roll d4. <strong>1</strong> a rare night-blooming waterlily, worth a few silver to an alchemist or apothecary; <strong>2</strong> a rowing boat sunk in the shallows, still sound, with an oar and a lost fishing creel (good for crossing the Mere); <strong>3</strong> a pool full of shining fish that leap in the moonlight (no reward, just very beautiful; Lull is moved to tears); <strong>4</strong> an old traveller's pack half-sunk in the reeds, with a few coins and a dry, rolled-up map of the river.</p><p><strong>If the party refuses to follow:</strong> the lights sulk and go out. Later that night, a lantern lands on someone's chest and wakes them by singing the rhyme again, louder.</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "LfnDc5yK0hEaijIk",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.LfnDc5yK0hEaijIk",
+      "name": "19. Caught in Iron",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Farmland, gardens and orchards near any village or farm.</p><h2>Read aloud</h2><blockquote><p>There's a high, furious buzzing from a vegetable patch beside the lane, like a wasp in a jar. Someone has put an old horseshoe on top of a cabbage and wired an upturned iron pail over a patch of strawberries. Under the pail, glowing faintly and kicking at the sides, is a very cross fairy. Painted on the pail in big letters are the words: GOT YOU, YOU LITTLE THIEF.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Sorrel Quickthorn (muffled, from inside):</strong> “Let me out! Let me out let me out let me out! It <em>stings</em>! It's IRON!”</li><li><strong>Sorrel Quickthorn:</strong> “I only had three strawberries. Four. Small ones. And a pea. Peas don't count.”</li><li><strong>Farmer Goss Pottle (arriving, red-faced):</strong> “Don't you let it out. That one's had every strawberry I've grown since Seedwhistle. It's eaten the peas off the vine. It took my <em>teeth</em> out of the glass one night and hid them in the hen house.”</li><li><strong>Sorrel Quickthorn (once freed):</strong> “You helped me. I owe you. I <em>hate</em> owing. Here. (She plucks a single shining hair from her head.) Burn this and say my name, and I'll come. Once. Don't waste it.”</li></ul><h2>Running it</h2><p>The iron pail burns the fairy, and the iron horseshoe keeps her from flying off. Whether to let her out is the party's choice. The farmer has a point.</p><p><strong>Making peace:</strong> a hero can broker a deal between Sorrel and Goss (<strong>Diplomacy, DC 15</strong>). For example, Sorrel keeps the slugs off his cabbages, and in return he leaves her one strawberry a day on the fence post. Both grumble; both agree.</p><p><strong>If they just free her:</strong> Goss is livid and won't sell to the party. Sorrel gives them her <strong>Fairy Favour</strong> (the hair): once, she'll come and do one small, quick, magical thing.</p><p><strong>If they leave her in the pail:</strong> that's allowed. Goss gives them a basket of vegetables. That night every hero gets a <strong>Petty Curse</strong>, laid by Sorrel's very angry sisters.</p><h2>If these heroes are there</h2><ul><li><strong>Dax:</strong> raised by Dobbs the smith, he'll know at once how to open the trap. The fairy is horrified by his iron-dust smell, and then very, very grateful.</li></ul>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "3Z0tpTtJOHWi7jos",
+      "_key": "!journal.pages!dog8KdUkfU9NcC02.3Z0tpTtJOHWi7jos",
+      "name": "20. The Changeling Hen",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where:</strong> Farms and villages: Bramblewick's outlying farms, Buttercombe, Clovermere, Hazeldew.</p><h2>Read aloud</h2><blockquote><p>A small girl is sitting on a fence, holding a chicken and crying. The chicken is a bit odd. It's a fat brown hen, but it's sitting the wrong way round in her arms, with its legs in the air, and it's eating a biscuit with its feet. When it sees you looking, it stops and says \"Cluck\" very clearly, in a high, posh voice.</p></blockquote><h2>Dialogue</h2><ul><li><strong>Elsie Dunwiddle (aged seven):</strong> “This isn't Mrs Puddleby. Mrs Puddleby is my <em>best hen</em>. She won Best Hen at the Clovermere show. This one can't even lay an egg. It laid a <em>conker</em>.”</li><li><strong>The 'hen':</strong> “Cluck. Cluck cluck. Bawk. <em>(aside)</em> Is that right? Is it bawk?”</li><li><strong>The 'hen':</strong> “Fine! FINE. I'm not a hen. I'm Lady Cobwebba Fennelfrond of the Midsummer Court. It was a <em>bet</em>. I bet my sister I could be a hen for a week. Do you know how hard it is? You have to eat <em>grit</em>.”</li><li><strong>Lady Cobwebba Fennelfrond:</strong> “Your hen's perfectly fine. She's having a lovely holiday at my sister's. In the hollow oak. Swapping back now would mean I <em>lose</em>, and I simply can't.”</li></ul><h2>Running it</h2><p>Spotting the fake hen is easy for anyone who knows fairies or chickens (<strong>Wilderness or Arcana, DC 12</strong>). Getting Lady Cobwebba to admit it is easier: she's a terrible hen and knows it.</p><p><strong>Getting Mrs Puddleby back:</strong> the hollow oak is half a mile off, full of fairies throwing a party for a very confused, very happy hen. The party can persuade Cobwebba to give up the bet (<strong>Diplomacy, DC 15</strong>), help her win it (keep everyone fooled for the rest of the day while Cobwebba is 'just a hen', a <strong>Deception, DC 15</strong> check when the farmer comes by), or go to the oak and bargain with the sister.</p><p><strong>Reward:</strong> Elsie's family gives the party a dozen eggs and a seat at supper. Mrs Puddleby, back home, lays a golden-yolked egg every morning for a week. If Cobwebba won her bet thanks to the party, she gives each of them a <strong>Fairy Gift</strong>.</p><p><strong>If the party try to take the real hen by force:</strong> a <strong>Petty Curse</strong> each (the cabbage one) and a very long, very loud complaint from both fairies.</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 2000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "folder": null,
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  }
+}

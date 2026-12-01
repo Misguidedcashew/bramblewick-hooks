@@ -1,8 +1,8 @@
 {
   "id": "bramblewick-hooks",
   "title": "Bramblewick's Finest: Homebrew Hooks",
-  "description": "Homebrew content and automation for Bramblewick's Finest (Crucible): custom backgrounds, the Goblin taxonomy, quest items and loot, plus talent automation for The Wizard's Curse.",
-  "version": "1.1.0",
+  "description": "Homebrew content and automation for Bramblewick's Finest (Crucible): custom backgrounds, the Goblin taxonomy, quest items and loot, non-combat Fairy Mischief random encounters, plus talent automation for The Wizard's Curse.",
+  "version": "1.2.0",
   "authors": [
     {
       "name": "Mark"
@@ -45,6 +45,26 @@
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "bramblewick-encounters",
+      "label": "Bramblewick Encounters",
+      "path": "packs/bramblewick-encounters",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bramblewick-tables",
+      "label": "Bramblewick Roll Tables",
+      "path": "packs/bramblewick-tables",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -53,7 +73,9 @@
       "sorting": "a",
       "packs": [
         "bramblewick-character-options",
-        "bramblewick-items"
+        "bramblewick-items",
+        "bramblewick-encounters",
+        "bramblewick-tables"
       ]
     }
   ],
