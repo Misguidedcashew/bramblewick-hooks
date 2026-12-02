@@ -6,6 +6,8 @@ Homebrew content and automation for the Bramblewick's Finest campaign (Foundry V
 
 - **Bramblewick Character Options** compendium (players can see it): the custom backgrounds (Wayward Noble, Shepherd, Humbled Physician, Exiled Firebrand), the Goblin taxonomy and The Wizard's Curse talent.
 - **Bramblewick Items & Quest Items** compendium (GM only): campaign loot, gear and quest items.
+- **Bramblewick Encounters** compendium (GM only): the *Fairy Mischief — Random Encounters* journal, 20 non-combat fairy encounters with read-aloud text and dialogue.
+- **Bramblewick Roll Tables** compendium (GM only): *Fairy Mischief (d20)*, whose results open the matching journal page. Point one slot of a region's encounter table at it.
 - `scripts/hooks.js`: talent automation (currently The Wizard's Curse).
 
 ## Editing the compendiums
@@ -16,6 +18,8 @@ The item data lives as JSON in `src/packs/<pack>/`. After changing it, rebuild t
 npm install
 npm run build:packs
 ```
+
+The Fairy Mischief text lives in `tools/fairy-mischief/content.py`. After editing it, regenerate its pack JSON with `python3 tools/fairy-mischief/build.py .` and then rebuild the packs.
 
 ## Installing and updating
 

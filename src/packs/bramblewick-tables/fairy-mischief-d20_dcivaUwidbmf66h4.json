@@ -1,0 +1,569 @@
+{
+  "_id": "dcivaUwidbmf66h4",
+  "_key": "!tables!dcivaUwidbmf66h4",
+  "name": "Fairy Mischief (d20)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Non-combat fairy encounters. Each result opens its page in the <em>Fairy Mischief — Random Encounters</em> journal. Point one slot of a region's encounter table at this table.</p>",
+  "results": [
+    {
+      "_id": "kJN2V3DTPIuNcJZd",
+      "_key": "!tables.results!dcivaUwidbmf66h4.kJN2V3DTPIuNcJZd",
+      "type": "document",
+      "name": "The Toll Toadstool",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.WIVlgEBjxytNhARE",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "FXUYfit1uQksxaQV",
+      "_key": "!tables.results!dcivaUwidbmf66h4.FXUYfit1uQksxaQV",
+      "type": "document",
+      "name": "The Boots in the Tree",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.IvcgleacdNwrt9YD",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "7EHGuER6eS3xO4IW",
+      "_key": "!tables.results!dcivaUwidbmf66h4.7EHGuER6eS3xO4IW",
+      "type": "document",
+      "name": "The Riddle on the Stile",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.zSQvDOK3NUDB8LWB",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "QwB3s0QKmeSlCg2h",
+      "_key": "!tables.results!dcivaUwidbmf66h4.QwB3s0QKmeSlCg2h",
+      "type": "document",
+      "name": "The Pie Thieves",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.7jpj9H3sACBUL5v2",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "rnH9Vzy19nVXhXah",
+      "_key": "!tables.results!dcivaUwidbmf66h4.rnH9Vzy19nVXhXah",
+      "type": "document",
+      "name": "The Wrong Signpost",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.KpmbagnZA291Y0vz",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "MOsTHycu1JLlZgez",
+      "_key": "!tables.results!dcivaUwidbmf66h4.MOsTHycu1JLlZgez",
+      "type": "document",
+      "name": "The Talking Cow",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.CSEkgQMMfDgWCK8X",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "Sfwaqi82dw8DXOob",
+      "_key": "!tables.results!dcivaUwidbmf66h4.Sfwaqi82dw8DXOob",
+      "type": "document",
+      "name": "The Fairy With Hiccups",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.rwR4XtgkYte0MRaG",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "CjhdYW3Jih1MYTcF",
+      "_key": "!tables.results!dcivaUwidbmf66h4.CjhdYW3Jih1MYTcF",
+      "type": "document",
+      "name": "What's Your Name?",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.RMceU3MQ9XulvTb3",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "t27Awph0hhXC5PRA",
+      "_key": "!tables.results!dcivaUwidbmf66h4.t27Awph0hhXC5PRA",
+      "type": "document",
+      "name": "The Magpie Market",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.CdhNoxLyi225uaJl",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "5qpYwCOopQRET9wY",
+      "_key": "!tables.results!dcivaUwidbmf66h4.5qpYwCOopQRET9wY",
+      "type": "document",
+      "name": "The Fairy Wedding",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.j3RR1ZNxwBJZlqtB",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "FCmvY0zl5zy7mkGu",
+      "_key": "!tables.results!dcivaUwidbmf66h4.FCmvY0zl5zy7mkGu",
+      "type": "document",
+      "name": "The Bridge Troll",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.89P9Yb1bGJxR297S",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "gxEPCn3hzJ4hd2gg",
+      "_key": "!tables.results!dcivaUwidbmf66h4.gxEPCn3hzJ4hd2gg",
+      "type": "document",
+      "name": "The Overnight Improvements",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.MFpBPx2FyukyGWZX",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "uFRemMOJZaWg6or9",
+      "_key": "!tables.results!dcivaUwidbmf66h4.uFRemMOJZaWg6or9",
+      "type": "document",
+      "name": "The Wishing Well",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.rrUkC6az2O8FqyRC",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "QSZMEAWMwSuYMgne",
+      "_key": "!tables.results!dcivaUwidbmf66h4.QSZMEAWMwSuYMgne",
+      "type": "document",
+      "name": "Hide and Seek",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.hWQH5pNjit0wLlMc",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "cdWDmIkwgsmPCjCc",
+      "_key": "!tables.results!dcivaUwidbmf66h4.cdWDmIkwgsmPCjCc",
+      "type": "document",
+      "name": "The Terror of the Thicket",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.Q95632TAiBeLospm",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "nHo2xLG70LUaaI6Y",
+      "_key": "!tables.results!dcivaUwidbmf66h4.nHo2xLG70LUaaI6Y",
+      "type": "document",
+      "name": "Painting the Flowers",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.TxFX6gdLWlAxko4Y",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "CdU1wEoms88LzH8k",
+      "_key": "!tables.results!dcivaUwidbmf66h4.CdU1wEoms88LzH8k",
+      "type": "document",
+      "name": "The Odd Pedlar",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.gPveKvY4ronwxGSQ",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "2Z4rsnHyxzEogAC5",
+      "_key": "!tables.results!dcivaUwidbmf66h4.2Z4rsnHyxzEogAC5",
+      "type": "document",
+      "name": "Lantern Lights",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.C4UhnXTG0gSfvMpF",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "5HGp9zDbS64rBq9J",
+      "_key": "!tables.results!dcivaUwidbmf66h4.5HGp9zDbS64rBq9J",
+      "type": "document",
+      "name": "Caught in Iron",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.LfnDc5yK0hEaijIk",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "bKo15hA5KUBhjtXb",
+      "_key": "!tables.results!dcivaUwidbmf66h4.bKo15hA5KUBhjtXb",
+      "type": "document",
+      "name": "The Changeling Hen",
+      "img": "icons/svg/book.svg",
+      "description": "",
+      "documentUuid": "Compendium.bramblewick-hooks.bramblewick-encounters.JournalEntry.dog8KdUkfU9NcC02.JournalEntryPage.3Z0tpTtJOHWi7jos",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "crucible",
+        "systemVersion": "0.11.3",
+        "createdTime": 1796083200000,
+        "modifiedTime": 1796083200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "crucible",
+    "systemVersion": "0.11.3",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  }
+}
