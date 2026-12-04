@@ -9,6 +9,11 @@ Homebrew content and automation for the Bramblewick's Finest campaign (Foundry V
 - **Bramblewick Encounters** compendium (GM only): the *Fairy Mischief — Random Encounters* journal, 20 non-combat fairy encounters with read-aloud text and dialogue.
 - **Bramblewick Roll Tables** compendium (GM only): *Fairy Mischief (d20)*, whose results open the matching journal page. Point one slot of a region's encounter table at it.
 - `scripts/hooks.js`: talent automation (currently The Wizard's Curse).
+- `scripts/weather-needs.js`: lets Calendaria's weather drive the Mortal Needs Cold, Heat and Exposure (`environmental`) needs. Each in-game hour on a scene flagged `bramblewick-hooks.weatherExposed` (the Alderwyn travel map), the active GM's client stresses or eases those needs for every tracked character:
+  - Cold: +3/h at 5 °C or below, +6 at 0 °C, +10 at -10 °C; +2 if wet and 15 °C or below; +2 if wind is 40 km/h or more and 10 °C or below. Eases 10/h at 12 °C or warmer.
+  - Heat: +3/h at 30 °C, +6 at 35 °C, +3 more in a heat wave. Eases 10/h below 25 °C.
+  - Exposure: +6/h in storms, +2 in rain or snow, +2 more in 60 km/h wind. Eases 5/h in calm weather.
+  - The world setting `bramblewick-hooks.sheltered` pauses it (the *Needs: Shelter (toggle)* macro flips it). The module setting *Weather drives Mortal Needs* turns it off.
 
 ## Editing the compendiums
 
