@@ -1,34 +1,62 @@
 /**
- * Bramblewick's Finest: make Calendaria's weather effects readable on battle maps.
+ * Bramblewick's Finest: make Calendaria's weather effects readable on our maps.
  *
- * FXMaster sizes particles relative to the scene's grid (its numbers assume a 100px grid).
- * Our battle maps use a 1 ft grid of 20-50px, so rain and snow come out 2-5x too small.
- * When Calendaria writes a weather effect (flags.fxmaster.effects.apiPreset_*) onto a scene
- * with a grid under 100px, scale the particles up by 100 / grid size.
+ * Calendaria writes its weather as FXMaster scene effects (flags.fxmaster.effects.apiPreset_*).
+ * FXMaster sizes particles for a 100px grid, and our maps don't fit that:
+ *  - Battle maps use a 1 ft grid of 20-50px, so rain and snow came out 2-5x too small.
+ *    By default, effects on scenes with a grid under 100px get scale x (100 / grid size).
+ *  - The Alderwyn hex map is pale parchment viewed zoomed out, so default rain is invisible.
+ *    A scene can carry its own tuning in flag bramblewick-hooks.weatherFx:
+ *    {scale, lifetime, density} multipliers and an optional tint colour, e.g.
+ *    {scale: 5.5, lifetime: 4, tint: "#2b3a4a"}.
+ * Each effect is adjusted once (marked options.bwScaled).
  */
 const MODULE_ID = "bramblewick-hooks";
 const BASE_GRID = 100;
-const MAX_SCALE = 5;
+const LIMITS = {scale: 5, lifetime: 5, density: 5};
 
 Hooks.once("init", () => {
   game.settings.register(MODULE_ID, "weatherFxScale", {
-    name: "Scale weather effects to the grid",
-    hint: "Enlarges Calendaria's FXMaster weather particles on scenes with a small grid (battle maps), so rain and snow are visible.",
+    name: "Scale weather effects to the map",
+    hint: "Enlarges Calendaria's FXMaster weather on small-grid battle maps, and applies per-scene tuning (flag bramblewick-hooks.weatherFx), so rain and snow are visible.",
     scope: "world", config: true, type: Boolean, default: true
   });
 });
 
+/** The multipliers and tint to use for a scene, or null to leave its effects alone. */
+export function weatherFxTuning(scene) {
+  const custom = scene.getFlag(MODULE_ID, "weatherFx");
+  if ( custom ) return {scale: 1, lifetime: 1, density: 1, tint: null, ...custom};
+  const gridSize = scene.grid?.size ?? BASE_GRID;
+  if ( gridSize >= BASE_GRID ) return null;
+  return {scale: BASE_GRID / gridSize, lifetime: 1, density: 1, tint: null};
+}
+
+const round = n => Math.round(n * 100) / 100;
+
 Hooks.on("preUpdateScene", (scene, changes) => {
   if ( !game.settings.get(MODULE_ID, "weatherFxScale") ) return;
-  const gridSize = scene.grid?.size ?? BASE_GRID;
-  if ( gridSize >= BASE_GRID ) return;
-  const factor = BASE_GRID / gridSize;
+  const effects = changes.flags?.fxmaster?.effects
+    ?? foundry.utils.getProperty(foundry.utils.expandObject(changes), "flags.fxmaster.effects");
+  if ( !effects || (typeof effects !== "object") ) return;
+  const tuning = weatherFxTuning(scene);
+  if ( !tuning ) return;
   const flat = foundry.utils.flattenObject(changes);
-  for ( const [path, value] of Object.entries(flat) ) {
-    const m = path.match(/^flags\.fxmaster\.effects\.(apiPreset_[^.]+)\.options\.scale$/);
-    if ( !m || (typeof value !== "number") ) continue;
-    if ( flat[`flags.fxmaster.effects.${m[1]}.options.bwScaled`] ) continue;
-    foundry.utils.setProperty(changes, path, Math.min(MAX_SCALE, Math.round(value * factor * 100) / 100));
-    foundry.utils.setProperty(changes, `flags.fxmaster.effects.${m[1]}.options.bwScaled`, true);
+  for ( const key of Object.keys(effects) ) {
+    if ( !key.startsWith("apiPreset_") ) continue;
+    const base = `flags.fxmaster.effects.${key}.options`;
+    if ( flat[`${base}.bwScaled`] ) continue;
+    let touched = false;
+    for ( const opt of ["scale", "lifetime", "density"] ) {
+      const value = flat[`${base}.${opt}`];
+      if ( (typeof value !== "number") || (tuning[opt] === 1) ) continue;
+      foundry.utils.setProperty(changes, `${base}.${opt}`, Math.min(LIMITS[opt], round(value * tuning[opt])));
+      touched = true;
+    }
+    if ( tuning.tint ) {
+      foundry.utils.setProperty(changes, `${base}.tint`, {apply: true, value: tuning.tint});
+      touched = true;
+    }
+    if ( touched ) foundry.utils.setProperty(changes, `${base}.bwScaled`, true);
   }
 });
