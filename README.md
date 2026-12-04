@@ -14,6 +14,7 @@ Homebrew content and automation for the Bramblewick's Finest campaign (Foundry V
   - Heat: +3/h at 30 °C, +6 at 35 °C, +3 more in a heat wave. Eases 10/h below 25 °C.
   - Exposure: +6/h in storms, +2 in rain or snow, +2 more in 60 km/h wind. Eases 5/h in calm weather.
   - The world setting `bramblewick-hooks.sheltered` pauses it (the *Needs: Shelter (toggle)* macro flips it). The module setting *Weather drives Mortal Needs* turns it off.
+- `scripts/weather-fx-scale.js`: FXMaster sizes weather particles for a 100px grid, and our battle maps use a 20-50px grid (1 ft squares), so Calendaria's rain and snow came out 2-5x too small. When Calendaria writes a weather effect onto a scene with a grid under 100px, this scales the particles up by 100 / grid size (setting *Scale weather effects to the grid*).
 
 ## Editing the compendiums
 
