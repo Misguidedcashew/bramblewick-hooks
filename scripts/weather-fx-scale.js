@@ -7,8 +7,9 @@
  *    By default, effects on scenes with a grid under 100px get scale x (100 / grid size).
  *  - The Alderwyn hex map is pale parchment viewed zoomed out, so default rain is invisible.
  *    A scene can carry its own tuning in flag bramblewick-hooks.weatherFx:
- *    {scale, lifetime, density} multipliers and an optional tint colour, e.g.
- *    {scale: 5.5, lifetime: 4, tint: "#2b3a4a"}.
+ *    {scale, lifetime, density} multipliers and an optional tint colour, plus optional
+ *    per-effect-type overrides under `types`, e.g.
+ *    {scale: 5.5, lifetime: 4, tint: "#2b3a4a", types: {snow: {scale: 2.5, lifetime: 1}}}.
  * Each effect is adjusted once (marked options.bwScaled).
  */
 const MODULE_ID = "bramblewick-hooks";
@@ -24,9 +25,12 @@ Hooks.once("init", () => {
 });
 
 /** The multipliers and tint to use for a scene, or null to leave its effects alone. */
-export function weatherFxTuning(scene) {
+export function weatherFxTuning(scene, type) {
   const custom = scene.getFlag(MODULE_ID, "weatherFx");
-  if ( custom ) return {scale: 1, lifetime: 1, density: 1, tint: null, ...custom};
+  if ( custom ) {
+    const {types, ...base} = custom;
+    return {scale: 1, lifetime: 1, density: 1, tint: null, ...base, ...(types?.[type] ?? {})};
+  }
   const gridSize = scene.grid?.size ?? BASE_GRID;
   if ( gridSize >= BASE_GRID ) return null;
   return {scale: BASE_GRID / gridSize, lifetime: 1, density: 1, tint: null};
@@ -39,11 +43,12 @@ Hooks.on("preUpdateScene", (scene, changes) => {
   const effects = changes.flags?.fxmaster?.effects
     ?? foundry.utils.getProperty(foundry.utils.expandObject(changes), "flags.fxmaster.effects");
   if ( !effects || (typeof effects !== "object") ) return;
-  const tuning = weatherFxTuning(scene);
-  if ( !tuning ) return;
   const flat = foundry.utils.flattenObject(changes);
   for ( const key of Object.keys(effects) ) {
     if ( !key.startsWith("apiPreset_") ) continue;
+    const type = flat[`flags.fxmaster.effects.${key}.type`] ?? scene.flags?.fxmaster?.effects?.[key]?.type;
+    const tuning = weatherFxTuning(scene, type);
+    if ( !tuning ) return;
     const base = `flags.fxmaster.effects.${key}.options`;
     if ( flat[`${base}.bwScaled`] ) continue;
     let touched = false;
