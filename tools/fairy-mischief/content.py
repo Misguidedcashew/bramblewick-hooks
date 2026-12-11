@@ -174,7 +174,6 @@ ENCOUNTERS = [
     {
         "title": "The Fairy With Hiccups",
         "where": "Anywhere. Good for quiet moments in woods or meadows.",
-        "hooks": ["**Krip:** he can tell straight away that the colour changes are real magic, not a trick. The fairies are delighted by a bird-man and keep asking if he can lay eggs."],
         "read": [
             "A fairy in a dress made of a single foxglove flower comes zigzagging through the air towards you, clearly not in control of where she's going. Every few seconds she gives a loud hiccup, and every time she does, something nearby changes colour. A patch of grass turns bright orange. A stone turns lilac. Then she hiccups again, and one of you turns green.",
         ],
@@ -234,7 +233,6 @@ ENCOUNTERS = [
         "title": "The Fairy Wedding",
         "where": "Woodland clearings and meadows, at dusk: the Whisperwood, the Thornwood, the Pink Acre, the Clovermere Lowlands.",
         "hooks": [
-            "**Krip:** the bride's mother wants the bird-man to sing at the reception, and won't take no for an answer.",
             "**Diesa:** the wedding cake is a single blackberry. If she offers to bake a proper one, she's guest of honour.",
         ],
         "read": [
