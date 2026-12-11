@@ -4,19 +4,7 @@
  */
 const TALENT_HOOKS = {
 
-  /** The Wizard's Curse (Krip): Bird's Eye and Perfect Mimicry. */
-  wizardsCurse0000: {
-    prepareSkillCheck(item, skill, rollData) {
-      // Bird's Eye: +1 boon on Awareness checks
-      if ( rollData.type === "awareness" ) {
-        rollData.boons.birdsEye = {label: "Bird's Eye", number: 1};
-      }
-      // Perfect Mimicry: +1 boon on Deception while the "Mimicking" effect is active
-      if ( (rollData.type === "deception") && this.effects.some(e => (e.name === "Mimicking") && !e.disabled) ) {
-        rollData.boons.mimicry = {label: "Perfect Mimicry", number: 1};
-      }
-    }
-  }
+  // No homebrew talents need automation at the moment.
 };
 
 function registerHooks() {
