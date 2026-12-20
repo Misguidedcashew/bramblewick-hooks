@@ -1,0 +1,103 @@
+/* Bramblewick journal layout: coloured boxes for read-aloud, GM, social,
+   exploration, hazard, combat, reward and Q&A text, plus divider headings
+   and check-outcome lists. Use in journal text pages, e.g.
+   <section class="bw-block bw-readaloud"><p>…</p></section>
+   <section class="bw-block bw-social"><h4>Talking with Isolde</h4>…</section> */
+
+.journal-page-content .bw-block,
+.editor-content .bw-block,
+.prosemirror .bw-block {
+  --bw-c: #9c7a2e;
+  border-left: 4px solid var(--bw-c);
+  background: color-mix(in srgb, var(--bw-c) 12%, transparent);
+  border-radius: 0 6px 6px 0;
+  padding: 0.5em 0.9em 0.6em;
+  margin: 0.9em 0;
+}
+.bw-block > h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0.15em 0 0.4em;
+  border: none;
+  font-size: 1em;
+  font-weight: 700;
+  color: var(--bw-c);
+}
+.bw-block > h4:not(:first-child) { margin-top: 0.9em; }
+.bw-block > h4:first-child::before {
+  content: var(--bw-label);
+  font-size: 0.7em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.1em 0.6em;
+  border-radius: 1em;
+  background: var(--bw-c);
+  color: #fff;
+}
+.bw-block h5 { margin: 0.6em 0 0.2em; font-size: 0.85em; opacity: 0.8; border: none; }
+.bw-block blockquote {
+  margin: 0.4em 0 0.4em 0.3em;
+  padding-left: 0.8em;
+  border-left: 2px solid color-mix(in srgb, var(--bw-c) 50%, transparent);
+  font-style: italic;
+  background: none;
+}
+
+.bw-readaloud { --bw-c: #8a3a5e; font-style: italic; }
+.bw-readaloud::before {
+  content: "Read aloud";
+  display: block;
+  font-style: normal;
+  font-size: 0.7em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bw-c);
+  margin-bottom: 0.3em;
+}
+.bw-gm          { --bw-c: #b08a2e; --bw-label: "GM"; }
+.bw-social      { --bw-c: #2f8079; --bw-label: "Social"; }
+.bw-exploration { --bw-c: #4a6fa8; --bw-label: "Explore"; }
+.bw-hazard      { --bw-c: #b0432f; --bw-label: "Hazard"; }
+.bw-combat      { --bw-c: #6a6f88; --bw-label: "Combat"; }
+.bw-reward      { --bw-c: #5c7d2f; --bw-label: "Reward"; }
+.bw-qna         { --bw-c: #8a7a66; --bw-label: "Q&A"; }
+
+.bw-qna .bw-question { font-weight: 700; margin: 0.7em 0 0.1em; }
+.bw-qna .bw-answer > p { margin: 0.1em 0 0.4em; }
+
+/* Divider headings: a title centred between two rules */
+.journal-page-content .bw-divider,
+.editor-content .bw-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  border: none;
+  text-align: center;
+  margin: 1.3em 0 0.6em;
+}
+.bw-divider::before,
+.bw-divider::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid currentColor;
+  opacity: 0.35;
+}
+
+/* Check outcomes: <ul class="bw-outcomes"><li class="bw-success">…</li></ul> */
+ul.bw-outcomes { list-style: none; padding: 0; margin: 0.5em 0; }
+ul.bw-outcomes > li {
+  position: relative;
+  padding: 0.3em 0.6em 0.3em 2.1em;
+  margin: 0.25em 0;
+  border-radius: 4px;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+ul.bw-outcomes > li::before { position: absolute; left: 0.6em; top: 0.3em; font-weight: 700; }
+ul.bw-outcomes > li.bw-crit::before    { content: "★"; color: #5c7d2f; }
+ul.bw-outcomes > li.bw-success::before { content: "✓"; color: #5c7d2f; }
+ul.bw-outcomes > li.bw-boon::before    { content: "+"; color: #2f8079; }
+ul.bw-outcomes > li.bw-failure::before { content: "✗"; color: #b0432f; }
+
+.journal-page-content .bw-meta { font-size: 0.9em; opacity: 0.75; }

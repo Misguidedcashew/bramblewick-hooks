@@ -15,6 +15,7 @@ Homebrew content and automation for the Bramblewick's Finest campaign (Foundry V
   - Exposure: +6/h in storms, +2 in rain or snow, +2 more in 60 km/h wind. Eases 5/h in calm weather.
   - The world setting `bramblewick-hooks.sheltered` pauses it (the *Needs: Shelter (toggle)* macro flips it). The module setting *Weather drives Mortal Needs* turns it off.
 - `scripts/weather-fx-scale.js`: makes Calendaria's FXMaster weather readable. FXMaster sizes particles for a 100px grid; on scenes with a smaller grid (our 1 ft battle maps, 20-50px) it scales particles up by 100 / grid size. A scene can carry its own tuning in flag `bramblewick-hooks.weatherFx` (`{scale, lifetime, density}` multipliers plus an optional `tint`); the Alderwyn hex map uses `{scale: 5.5, lifetime: 4, tint: "#2b3a4a", types: {snow: {scale: 2.5, lifetime: 1}}}` (a `types` entry overrides the tuning for one effect type) so rain shows on the pale parchment. Setting: *Scale weather effects to the map*.
+- **Journal layout** (`styles/journal.css`): coloured boxes for journal text pages. Wrap text in `<section class="bw-block bw-readaloud">`, `bw-gm`, `bw-social`, `bw-exploration`, `bw-hazard`, `bw-combat`, `bw-reward` or `bw-qna` (questions as `<p class="bw-question">`, answers in `<div class="bw-answer">`). Start a box with an `<h4>` title to get its label. Headings with `class="bw-divider"` sit between two rules, and `<ul class="bw-outcomes">` lists check results with `bw-crit`, `bw-success`, `bw-boon` and `bw-failure` items.
 
 ## Editing the compendiums
 
