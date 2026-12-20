@@ -7,7 +7,6 @@
 .journal-page-content .bw-block,
 .editor-content .bw-block,
 .prosemirror .bw-block {
-  --bw-c: #9c7a2e;
   border-left: 4px solid var(--bw-c);
   background: color-mix(in srgb, var(--bw-c) 12%, transparent);
   border-radius: 0 6px 6px 0;
@@ -44,7 +43,8 @@
   background: none;
 }
 
-.bw-readaloud { --bw-c: #8a3a5e; font-style: italic; }
+.bw-block { --bw-c: #9c7a2e; }
+.bw-block.bw-readaloud { --bw-c: #8a3a5e; font-style: italic; }
 .bw-readaloud::before {
   content: "Read aloud";
   display: block;
@@ -56,13 +56,13 @@
   color: var(--bw-c);
   margin-bottom: 0.3em;
 }
-.bw-gm          { --bw-c: #b08a2e; --bw-label: "GM"; }
-.bw-social      { --bw-c: #2f8079; --bw-label: "Social"; }
-.bw-exploration { --bw-c: #4a6fa8; --bw-label: "Explore"; }
-.bw-hazard      { --bw-c: #b0432f; --bw-label: "Hazard"; }
-.bw-combat      { --bw-c: #6a6f88; --bw-label: "Combat"; }
-.bw-reward      { --bw-c: #5c7d2f; --bw-label: "Reward"; }
-.bw-qna         { --bw-c: #8a7a66; --bw-label: "Q&A"; }
+.bw-block.bw-gm          { --bw-c: #b08a2e; --bw-label: "GM"; }
+.bw-block.bw-social      { --bw-c: #2f8079; --bw-label: "Social"; }
+.bw-block.bw-exploration { --bw-c: #4a6fa8; --bw-label: "Explore"; }
+.bw-block.bw-hazard      { --bw-c: #b0432f; --bw-label: "Hazard"; }
+.bw-block.bw-combat      { --bw-c: #6a6f88; --bw-label: "Combat"; }
+.bw-block.bw-reward      { --bw-c: #5c7d2f; --bw-label: "Reward"; }
+.bw-block.bw-qna         { --bw-c: #8a7a66; --bw-label: "Q&A"; }
 
 .bw-qna .bw-question { font-weight: 700; margin: 0.7em 0 0.1em; }
 .bw-qna .bw-answer > p { margin: 0.1em 0 0.4em; }
