@@ -2,7 +2,7 @@
   "id": "bramblewick-hooks",
   "title": "Bramblewick's Finest: Homebrew Hooks",
   "description": "Homebrew content and automation for Bramblewick's Finest (Crucible): custom backgrounds, the Goblin taxonomy, quest items and loot, non-combat Fairy Mischief random encounters, Calendaria weather feeding Mortal Needs (Cold, Heat, Exposure), and a journal layout with coloured read-aloud, GM, social, exploration, hazard, combat and reward boxes.",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "authors": [
     {
       "name": "Mark"
