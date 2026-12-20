@@ -1,8 +1,8 @@
 {
   "id": "bramblewick-hooks",
   "title": "Bramblewick's Finest: Homebrew Hooks",
-  "description": "Homebrew content and automation for Bramblewick's Finest (Crucible): custom backgrounds, the Goblin taxonomy, quest items and loot, non-combat Fairy Mischief random encounters, Calendaria weather feeding Mortal Needs (Cold, Heat, Exposure).",
-  "version": "1.3.3",
+  "description": "Homebrew content and automation for Bramblewick's Finest (Crucible): custom backgrounds, the Goblin taxonomy, quest items and loot, non-combat Fairy Mischief random encounters, Calendaria weather feeding Mortal Needs (Cold, Heat, Exposure), and a journal layout with coloured read-aloud, GM, social, exploration, hazard, combat and reward boxes.",
+  "version": "1.4.0",
   "authors": [
     {
       "name": "Mark"
@@ -93,5 +93,8 @@
   ],
   "url": "https://github.com/Misguidedcashew/bramblewick-hooks",
   "manifest": "https://raw.githubusercontent.com/Misguidedcashew/bramblewick-hooks/main/module.json",
-  "download": "https://github.com/Misguidedcashew/bramblewick-hooks/raw/main/module.zip"
+  "download": "https://github.com/Misguidedcashew/bramblewick-hooks/raw/main/module.zip",
+  "styles": [
+    "styles/journal.css"
+  ]
 }
