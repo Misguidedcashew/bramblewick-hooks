@@ -78,7 +78,8 @@ export function layOut(plan, name, flameFor = () => null) {
         const [dx, dy] = {n: [0, -1], s: [0, 1], e: [1, 0], w: [-1, 0]}[out];
         for ( let i = -1; i <= size; i++ ) outside.push(cell(x + (step[0] * i) + dx, y + (step[1] * i) + dy));
       }
-      const scale = double ? size / 2 : size * 0.85, mid = (size - 1) / 2, offset = double ? scale / 2 : 0;
+      // The door has to fill its opening exactly, or sight leaks past its edges
+      const scale = double ? size / 2 : size, mid = (size - 1) / 2, offset = double ? scale / 2 : 0;
       // A double door is anchored on its first leaf, which for a turned one is the southern leaf
       if ( dir === "h" ) b.put(double ? "doorDoubleWood" : "doorWood", x + mid - offset, y, 0, scale);
       else b.put(double ? "doorDoubleWood" : "doorWood", x, y + mid + offset, Math.PI / 2, scale);
