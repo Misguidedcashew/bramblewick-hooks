@@ -1,8 +1,8 @@
 {
   "id": "bramblewick-hooks",
   "title": "Bramblewick's Finest: Homebrew Hooks",
-  "description": "Homebrew content and automation for Bramblewick's Finest (Crucible): custom backgrounds, the Goblin taxonomy, quest items and loot, non-combat Fairy Mischief random encounters, Calendaria weather feeding Mortal Needs (Cold, Heat, Exposure), battle maps built from the terrain under a random encounter, and a journal layout with coloured read-aloud, GM, social, exploration, hazard, combat and reward boxes.",
-  "version": "1.5.0",
+  "description": "Homebrew content and automation for Bramblewick's Finest (Crucible): custom backgrounds, the Goblin taxonomy, quest items and loot, non-combat Fairy Mischief random encounters, Calendaria weather feeding Mortal Needs (Cold, Heat, Exposure), battle maps built from the terrain under a random encounter, interiors for town buildings, and a journal layout with coloured read-aloud, GM, social, exploration, hazard, combat and reward boxes.",
+  "version": "1.6.0",
   "authors": [
     {
       "name": "Mark"
@@ -31,6 +31,10 @@
       {
         "id": "worldsmith",
         "type": "module"
+      },
+      {
+        "id": "dungeon-quill",
+        "type": "module"
       }
     ]
   },
@@ -38,7 +42,8 @@
     "scripts/hooks.js",
     "scripts/weather-needs.js",
     "scripts/weather-fx-scale.js",
-    "scripts/encounter-maps.js"
+    "scripts/encounter-maps.js",
+    "scripts/interiors.js"
   ],
   "packs": [
     {
