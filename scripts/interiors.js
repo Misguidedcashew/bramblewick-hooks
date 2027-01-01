@@ -1,14 +1,18 @@
 /**
  * Bramblewick's Finest: "Interior" button on Land & City Weave place cards.
  *
- * Buildings with a floor plan in interior-plans.js get a GM-only button on their place card. The
- * first click has Dungeon Weave draw the plan as a new scene, with its walls, doors and lights, and
- * shows it to the GM. Later clicks open that scene again. Nothing is activated, so players stay put.
+ * Every building on a town map gets a GM-only button on its place card. The first click makes up a floor
+ * plan for that kind and size of building (interior-generator.js), or takes the hand-made one from
+ * interior-plans.js, and has Dungeon Weave draw it as a new scene, with its walls, doors and lights.
+ * Later clicks open that scene again. Nothing is activated, so players stay put.
+ *
+ * Buildings without a card can be made with the Make an interior tool in the token controls.
  *
  * The button goes through World Weave's own place action registry. Drawing leans on internals of
  * dungeon-quill 1.1.3, all reached through loadDungeonWeave().
  */
 import { PLANS } from "./interior-plans.js";
+import { RECIPES, generatePlan, recipeFor } from "./interior-generator.js";
 
 const MODULE_ID = "bramblewick-hooks";
 const DUNGEON = "dungeon-quill";
@@ -67,7 +71,7 @@ export function layOut(plan, name, flameFor = () => null) {
      * A door whose opening starts at x,y and runs east ("h") or south ("v").
      * `out` ("n", "s", "e" or "w") marks a door to the outside, so the ground beyond it is left open.
      */
-    door(style, dir, x, y, {size = 4, out = null} = {}) {
+    door(style, dir, x, y, {size = 4, out = null, kind = "doorWood"} = {}) {
       const step = dir === "h" ? [1, 0] : [0, 1], double = size > 4;
       for ( let i = 0; i < size; i++ ) {
         const [cx, cy] = [x + (step[0] * i), y + (step[1] * i)], index = cell(cx, cy);
@@ -81,8 +85,8 @@ export function layOut(plan, name, flameFor = () => null) {
       // The door has to fill its opening exactly, or sight leaks past its edges
       const scale = double ? size / 2 : size, mid = (size - 1) / 2, offset = double ? scale / 2 : 0;
       // A double door is anchored on its first leaf, which for a turned one is the southern leaf
-      if ( dir === "h" ) b.put(double ? "doorDoubleWood" : "doorWood", x + mid - offset, y, 0, scale);
-      else b.put(double ? "doorDoubleWood" : "doorWood", x, y + mid + offset, Math.PI / 2, scale);
+      if ( dir === "h" ) b.put(double ? "doorDoubleWood" : kind, x + mid - offset, y, 0, scale);
+      else b.put(double ? "doorDoubleWood" : kind, x, y + mid + offset, Math.PI / 2, scale);
     },
     /** Furniture. `rot` 0 has its back to the north wall; use N, S, E and W from interior-plans.js. */
     put(kind, x, y, rot = 0, scale = 3.4, extra = {}) {
@@ -107,7 +111,7 @@ export function layOut(plan, name, flameFor = () => null) {
 async function loadDungeonWeave() {
   const [meta, generator, terrain] = await Promise.all(["asset-meta", "generator", "terrain-core"]
     .map(file => import(foundry.utils.getRoute(`modules/${DUNGEON}/scripts/${file}.mjs`))));
-  if ( !meta.flameCompanionOf || !generator.deriveWalls || !terrain.snapshotDungeonToTerrainFlag || !terrain.prepareTerrainFlagWrite ) {
+  if ( !meta.flameCompanionOf || !meta.ASSET_PLACEMENT_BOUNDS || !generator.deriveWalls || !terrain.snapshotDungeonToTerrainFlag || !terrain.prepareTerrainFlagWrite ) {
     throw new Error("this version of Dungeon Weave works differently.");
   }
   return {meta, generator, terrain};
@@ -146,9 +150,24 @@ async function addStairs(scene, stairs) {
   await scene.createEmbeddedDocuments("Region", regions, {keepId: true});
 }
 
-/** Draw a building's floor plan as a new scene. */
-export async function buildInterior({name, plan, town = null, place = null}) {
+/** How much floor a piece of furniture takes up, as [left, top, right, bottom] at scale 1. */
+const boundsFrom = meta => (kind, variant) => {
+  const bounds = meta.ASSET_VARIANT_PLACEMENT_BOUNDS?.[kind]?.[variant] ?? meta.ASSET_PLACEMENT_BOUNDS[kind];
+  if ( !bounds ) throw new Error(`Dungeon Weave has no "${kind}".`);
+  const [left, right, top, bottom] = bounds;
+  return [left, top, right, bottom];
+};
+
+/**
+ * Draw a building as a new scene: from a hand-made `plan`, or else made up for its `kind` (see RECIPES).
+ * `w` and `d` are its plot on the town map in metres; without them `size` goes from 0 to 1.
+ */
+export async function buildInterior({name, plan = null, kind = null, w, d, size, seed = null, town = null, place = null}) {
   const weave = await loadDungeonWeave();
+  if ( !plan ) {
+    seed ??= Math.floor(Math.random() * 2 ** 31);
+    plan = generatePlan(kind, {w, d, size, seed, boundsOf: boundsFrom(weave.meta)});
+  }
   const layout = layOut(plan, name, weave.meta.flameCompanionOf);
   const flag = terrainFlag(weave, layout, name);
   const folder = game.folders.find(f => (f.type === "Scene") && (f.name === FOLDER))
@@ -160,7 +179,7 @@ export async function buildInterior({name, plan, town = null, place = null}) {
     // Daylight indoors. After dark the lamps and fires take over.
     environment: {globalLight: {enabled: true, darkness: {min: 0, max: 0.5}}},
     levels: [{_id: "defaultLevel0000", name, background: {color: GARDEN}}],
-    flags: {[DUNGEON]: {dungeon: flag}, [MODULE_ID]: {interior: {town, place, version: plan.version ?? 1}}}
+    flags: {[DUNGEON]: {dungeon: flag}, [MODULE_ID]: {interior: {town, place, kind, w, d, size, seed}}}
   });
   if ( layout.stairs.length ) await addStairs(scene, layout.stairs);
   return scene;
@@ -175,36 +194,73 @@ const enabled = () => game.user.isGM && game.settings.get(MODULE_ID, SETTING) &&
 const nameOf = (place, ctx) => ctx?.summary?.name ?? place?.name;
 let busy = false;
 
-async function openInterior(scene, place, ctx) {
-  const id = ctx?.summary?.id ?? place.id, built = interiorOf(scene.uuid, id);
-  if ( built ) return void await built.view();
-  if ( busy ) return;
+/** Build an interior and show it, one at a time. */
+async function show(options) {
+  if ( busy ) return null;
   busy = true;
   try {
-    const name = nameOf(place, ctx);
-    const interior = await buildInterior({name, plan: planFor(name), town: scene.uuid, place: id});
+    const interior = await buildInterior(options);
     await interior.view();
+    return interior;
   } catch ( error ) {
     console.error(`${MODULE_ID} | interior`, error);
     ui.notifications.error(`Interior: ${error.message}`);
+    return null;
   } finally {
     busy = false;
   }
 }
 
+async function openInterior(scene, place, ctx) {
+  const id = ctx?.summary?.id ?? place.id, built = interiorOf(scene.uuid, id);
+  if ( built ) return void await built.view();
+  const name = nameOf(place, ctx), plan = planFor(name);
+  await show({name, plan, kind: plan ? null : recipeFor(place.asset, name), w: place.w, d: place.d, town: scene.uuid, place: id});
+}
+
+/** Swap the made-up interior on screen for another one of the same kind and size. */
+async function redraw(scene) {
+  if ( scene.tokens.size ) return void ui.notifications.warn("Interior: move the tokens out of this scene first, since redrawing replaces it.");
+  const {name} = scene, {kind, w, d, size, town, place} = scene.flags[MODULE_ID].interior;
+  if ( await show({name, kind, w, d, size, town, place}) ) await scene.delete();
+}
+
+/** Ask what to build, for buildings that have no card on a town map. */
+async function askInterior() {
+  const current = canvas.scene, old = current?.flags?.[MODULE_ID]?.interior;
+  const kinds = Object.entries(RECIPES).sort(([, a], [, b]) => a.label.localeCompare(b.label));
+  const options = kinds.map(([kind, {label}]) => `<option value="${kind}"${kind === "cottage" ? " selected" : ""}>${label}</option>`).join("");
+  const buttons = [{action: "build", label: "Make it", icon: "fa-solid fa-door-open", default: true, callback: (event, button) => new foundry.applications.ux.FormDataExtended(button.form).object}];
+  if ( old?.kind && !current.active ) buttons.push({action: "redraw", label: "Redraw this one", icon: "fa-solid fa-dice"});
+  const answer = await foundry.applications.api.DialogV2.wait({
+    window: {title: "Make an interior", icon: "fa-solid fa-door-open"},
+    content: `<div class="form-group"><label>Building</label><div class="form-fields"><select name="kind">${options}</select></div></div>
+      <div class="form-group"><label>Size</label><div class="form-fields"><select name="size"><option value="0">Small</option><option value="0.5" selected>Medium</option><option value="1">Large</option></select></div></div>
+      <div class="form-group"><label>Name</label><div class="form-fields"><input type="text" name="name" placeholder="Optional"></div></div>`,
+    buttons, rejectClose: false
+  });
+  if ( answer === "redraw" ) await redraw(current);
+  else if ( answer?.kind ) await show({name: answer.name?.trim() || RECIPES[answer.kind].label, kind: answer.kind, size: Number(answer.size)});
+}
+
 function register(weave) {
   weave?.registerPlaceAction?.({
     id: `${MODULE_ID}.interior`, label: "Interior", icon: "fa-solid fa-door-open", order: 20,
-    when: (scene, place, ctx) => enabled() && (ctx?.source === CITY_MAP) && !!planFor(nameOf(place, ctx)),
+    when: (scene, place, ctx) => enabled() && (ctx?.source === CITY_MAP) && !!(planFor(nameOf(place, ctx)) || recipeFor(place?.asset, nameOf(place, ctx))),
     run: openInterior
   });
 }
 
 Hooks.once("worldWeave.register", register);
+Hooks.on("getSceneControlButtons", controls => {
+  const tools = controls.tokens?.tools;
+  if ( !tools || !enabled() ) return;
+  tools.bramblewickInterior = {name: "bramblewickInterior", title: "Make an interior", icon: "fa-solid fa-door-open", order: Object.keys(tools).length, button: true, onChange: () => askInterior()};
+});
 Hooks.once("init", () => {
   game.settings.register(MODULE_ID, SETTING, {
-    name: "Interior button",
-    hint: "Adds a GM-only Interior button to the place cards of town buildings that have a floor plan. Dungeon Weave draws the inside as a new scene the first time.",
-    scope: "world", config: true, type: Boolean, default: true, requiresReload: false
+    name: "Building interiors",
+    hint: "Adds a GM-only Interior button to the place cards of town buildings, and a Make an interior tool to the token controls. Dungeon Weave draws the inside as a new scene.",
+    scope: "world", config: true, type: Boolean, default: true, requiresReload: true
   });
 });
