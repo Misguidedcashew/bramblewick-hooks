@@ -20,6 +20,8 @@ const CITY_MAP = "city-weave";
 const SETTING = "interiors";
 const FOLDER = "Building Interiors";
 const GARDEN = "#4c5a33";
+// Dungeon Weave's bench model sits about 15 degrees crooked
+const STRAIGHTEN = {bench: -0.26};
 
 /* ---------------------------------------- */
 /*  Planning: floor plan -> Dungeon Weave   */
@@ -90,7 +92,7 @@ export function layOut(plan, name, flameFor = () => null) {
     },
     /** Furniture. `rot` 0 has its back to the north wall; use N, S, E and W from interior-plans.js. */
     put(kind, x, y, rot = 0, scale = 3.4, extra = {}) {
-      const prop = {kind, x: x + ox, y: y + oy, rot, scale, variant: 0, roomId: -1, ...extra};
+      const prop = {kind, x: x + ox, y: y + oy, rot: rot + (STRAIGHTEN[kind] ?? 0), scale, variant: 0, roomId: -1, ...extra};
       props.push(prop);
       const flame = flameFor(prop);
       if ( flame ) props.push(flame);
