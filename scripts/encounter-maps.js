@@ -335,21 +335,31 @@ export async function buildEncounterMap({spot, needs, name, seed}) {
   const plan = planMap(hex, world.transport, needs, seed);
   const launch = {project: `bw-${foundry.utils.randomID()}`, name, seed, water: "none", relief: "flat",
     env: weave.terrainRecipe(hex, world).env, culture: weave.culture, mapKind: "region", ...plan};
-  const before = new Set(game.scenes.keys());
+  // Name and file the scene as it is created. A second update would set off Land & City Weave's
+  // journal sync twice at once, and the two collide.
+  let created = null;
+  const label = scene => {
+    if ( scene.flags?.[CITY]?.city?.id !== launch.project ) return;
+    scene.updateSource({name, navigation: false, folder: folder.id,
+      [`flags.${MODULE_ID}.encounterMap`]: {scene: spot.scene, col: hex.col, row: hex.row}});
+  };
+  const note = scene => { if ( scene.flags?.[CITY]?.city?.id === launch.project ) created = scene; };
+  let folder;
   const workbench = weave.openCityWorkbench({launch});
+  Hooks.on("preCreateScene", label);
+  Hooks.on("createScene", note);
   try {
     await drawn();
+    folder = game.folders.find(f => (f.type === "Scene") && (f.name === FOLDER))
+      ?? await Folder.implementation.create({name: FOLDER, type: "Scene"});
     if ( !await workbench.save() ) throw new Error("Land & City Weave could not save the map.");
   } finally {
+    Hooks.off("preCreateScene", label);
+    Hooks.off("createScene", note);
     workbench.close();
   }
-  const scene = game.scenes.find(s => !before.has(s.id) && s.flags?.[CITY]?.city);
-  if ( !scene ) throw new Error("the map was saved but its scene could not be found.");
-  const folder = game.folders.find(f => (f.type === "Scene") && (f.name === FOLDER))
-    ?? await Folder.implementation.create({name: FOLDER, type: "Scene"});
-  await scene.update({name, folder: folder.id, navigation: false,
-    [`flags.${MODULE_ID}.encounterMap`]: {scene: spot.scene, col: hex.col, row: hex.row}});
-  return scene;
+  if ( !created ) throw new Error("the map was saved but its scene could not be found.");
+  return created;
 }
 
 /** The encounter a message rolled: {needs, name}, or null if it gets no button. */
