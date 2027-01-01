@@ -52,19 +52,19 @@ const reevesHouse = {
     // Isolde's study: the desk faces the door, with the hall and the stairs in view
     b.put("libraryRug", 53, 29, N, 4); b.put("libraryScribeDesk", 54, 30.5, E, 3); b.put("chair", 58.2, 30.5, E, 3.8);
     b.put("chair", 49, 27.5, W); b.put("chair", 49, 34, W);
-    for ( const y of [22, 26, 35] ) b.put("bookshelf", 61.3, y, E, 4);
+    for ( const y of [22, 26, 35] ) b.put("bookshelf", 60.7, y, E, 4);
     b.put("libraryCatalogCabinet", 47, 20, N, 3); b.put("chest", 46, 38, S, 3.2); b.put("candelabrum", 60, 38, 0, 2.8);
     b.light(54, 19, N); b.light(54, 39, S);
     // Old study: narrow, shelved to the ceiling, a big chest under the window
-    for ( const x of [26, 30, 38] ) b.put("libraryBookshelfFull", x, 1.5, N, 3.2);
-    for ( const x of [26, 30] ) b.put("libraryBookshelfWorn", x, 11.8, S, 3.2);
-    b.put("chest", 34, 1.9, N, 4.6); b.put("libraryBookPile", 34, 4.4, N, 2.6);
+    for ( const x of [27, 32.5] ) b.put("libraryBookshelfFull", x, 1.5, N, 3.2);
+    for ( const x of [27, 32.2] ) b.put("libraryBookshelfWorn", x, 11.8, S, 3.2);
+    b.put("chest", 37.8, 1.9, N, 4.6); b.put("libraryBookPile", 37.8, 4.4, N, 2.6);
     b.put("libraryScribeDesk", 29.5, 6.5, N, 2.6); b.put("chair", 29.5, 4, N);
-    b.put("bookshelf", 42.2, 7, E, 4); b.put("candelabrum", 25.2, 6.5, 0, 2.4);
+    b.put("bookshelf", 41.7, 7, E, 4); b.put("candelabrum", 25.2, 6.5, 0, 2.4);
     // Dining room
     b.put("banquetTable", 52.5, 5.5, 0, 3.6);
     for ( const y of [6, 9, 12] ) { b.put("chair", 49, y, W); b.put("chair", 56, y, E); }
-    b.put("wallShelf", 60.8, 5, E, 4.2); b.put("bottleRack", 60.8, 10, E, 3.8);
+    b.put("wallShelf", 60.3, 5, E, 4.2); b.put("bottleRack", 60.5, 10, E, 3.8);
     b.light(52, 1, N); b.light(53, 17, S); b.put("candelabrum", 46, 2.5, 0, 2.8);
     // Kitchen, with the back stairs
     b.put("stairUpNarrow", 20.5, 3.3, N, 3.6);
@@ -89,12 +89,12 @@ const reevesHouse = {
     // Landing
     b.put("stairStraightDown", 26.5, 23, N, 2);
     b.stairs("Main stairs", 24, 19, 6, 8);
-    b.put("rug", 33, 26, 0, 7); b.put("bench", 33, 38.3, S, 4.4); b.put("bookshelf", 39, 38.9, S, 4); b.put("table", 41, 23, 0, 2.6, {variant: 1});
+    b.put("rug", 33, 26, 0, 7); b.put("bench", 33, 38.3, S, 4.4); b.put("bookshelf", 39, 38.9, S, 4); b.put("table", 40.5, 23, 0, 2.6, {variant: 1});
     b.light(32, 14, N); b.light(27, 39, S);
-    // Kleeia's bedchamber: gowns on forms, dressing table, window seat with the hidden travel books
+    // Kleeia's bedchamber: bolts of cloth for the three gowns, dressing table, window seat with the hidden travel books
     b.put("bed", 56.5, 4.2, N, 4.8); b.put("crate", 53, 2.5, 0, 2.4); b.put("libraryRug", 52.5, 9.5, N, 3.4);
-    for ( const x of [45.8, 48.4, 51] ) b.put("armorStand", x, 2.3, N, 2.8);
-    b.put("workbench", 52.5, 16.4, S, 2.6); b.put("stool", 52.5, 13.8, S);
+    [45.8, 48.4, 51].forEach(x => b.put("clothBolts", x, 2.6, W, 4));
+    b.put("table", 52, 15.5, 0, 3, {variant: 1}); b.put("stool", 52, 12.9, S);
     b.put("bench", 61, 10.5, E, 4.6); b.put("libraryBookPile", 60.6, 13.4, E, 2.2); b.put("chest", 59, 16.3, S, 3);
     b.light(61, 5, E); b.put("candelabrum", 57, 16, 0, 2.4);
     // Isolde and Thalion
@@ -105,7 +105,7 @@ const reevesHouse = {
     b.put("bed", 57, 23, N, 4.6); b.put("crate", 53.5, 20.5, 0, 2.4); b.put("rug", 53, 30, 0, 6); b.put("chest", 58, 38, S, 3.4);
     table(b, 48, 36, {sides: "ne", variant: 1}); b.light(61, 30, E); b.light(50, 19, N);
     // Sewing room
-    b.put("workbench", 30, 5.5, N, 3.4); b.put("stool", 30, 8.6, S); b.put("clothBolts", 26, 2.4, N, 3); b.put("clothBolts", 38, 2.4, N, 3);
+    b.put("table", 30, 5.5, 0, 4); b.put("stool", 30, 8.6, S); b.put("clothBolts", 26, 2.4, N, 3); b.put("clothBolts", 38, 2.4, N, 3);
     b.put("cubbyShelf", 33, 1.6, N, 3.2); b.put("chair", 39, 9, S); b.light(42, 6, E);
     // Box room, with the back stairs
     b.put("stairDownNarrow", 20.5, 3.3, N, 3.6);

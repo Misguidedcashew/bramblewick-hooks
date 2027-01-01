@@ -156,6 +156,8 @@ export async function buildInterior({name, plan, town = null, place = null}) {
   const scene = await Scene.implementation.create({
     name, folder: folder.id, navigation: false, width: layout.W * 20, height: layout.H * 20, padding: 0,
     grid: {type: CONST.GRID_TYPES.SQUARE, size: 100, distance: 5, units: "ft"},
+    // Daylight indoors. After dark the lamps and fires take over.
+    environment: {globalLight: {enabled: true, darkness: {min: 0, max: 0.5}}},
     levels: [{_id: "defaultLevel0000", name, background: {color: GARDEN}}],
     flags: {[DUNGEON]: {dungeon: flag}, [MODULE_ID]: {interior: {town, place, version: plan.version ?? 1}}}
   });
